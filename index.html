@@ -209,6 +209,9 @@ button{font-family:inherit;color:inherit}
 .segbtn{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
 .segbtn button{border:0;background:transparent;padding:6px 13px;font-size:12.5px;color:var(--muted);cursor:pointer}
 .segbtn button.on{background:var(--ink);color:var(--card)}
+.segbtn.xs button{padding:4px 10px;font-size:11.5px}
+#flashStage.swap{animation:swapIn .28s ease}
+@keyframes swapIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 .danger{color:var(--warm);border-color:var(--warm)}
 
 /* ========== 底部导航 ========== */
@@ -311,7 +314,13 @@ html[data-theme="dark"] .datein{color-scheme:dark;background:var(--soft);border-
     </div>
     <div class="rowline">
       <span id="flashStat">今日 0 题</span>
-      <button class="mini" id="btnShuffle">换一批</button>
+      <span class="row" style="gap:8px">
+        <span class="segbtn xs" id="orderSeg">
+          <button data-order="seq">顺序</button>
+          <button data-order="rnd">乱序</button>
+        </span>
+        <button class="mini" id="btnShuffle">换一批</button>
+      </span>
     </div>
     <div id="flashStage"></div>
   </section>
@@ -888,7 +897,7 @@ function intervals(){ return examInfo() ? INTERVAL_EXAM : INTERVAL; }
 function loadState(){
   let s = {};
   try { s = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch(e){ s = {}; }
-  return Object.assign({box:{}, due:{}, seen:{}, wrong:{}, history:{}, star:{}, exam:'', theme:'auto', font:2, intro:false, sess:null, savedAt:0}, s);
+  return Object.assign({box:{}, due:{}, seen:{}, wrong:{}, history:{}, star:{}, exam:'', theme:'auto', font:2, intro:false, sess:null, savedAt:0, order:'seq'}, s);
 }
 let S = loadState();
 /* 双写：主键 + 备份键，任一被清空时可从另一份恢复 */
@@ -1048,6 +1057,8 @@ function buildQueue(){
   const fresh = DATA.filter(d => S.box[d.n] === undefined)
                     .sort((a,b) => (starOf(b.n) - starOf(a.n)) || (a.n - b.n))   // ★ 优先，其余按题号
                     .slice(0, quota);
+  /* 乱序版：到期复习与新题各自打乱；顺序版保持到期时间 / 题号顺序 */
+  if(S.order === 'rnd'){ shuffle(due); shuffle(fresh); }
   // 到期复习与新题交替出现
   const out = [];
   while(due.length || fresh.length){
@@ -1055,6 +1066,47 @@ function buildQueue(){
     if(fresh.length) out.push(fresh.shift());
   }
   return out;
+}
+
+/* 换一批：顺序版把队首 10 题挪到队尾（顺延一批），乱序版重新打乱，均不丢题 */
+function reshuffle(){
+  let list = session.list.slice();
+  if(!list.length){
+    startExtra();
+    return;
+  }
+  if(list.length > 1){
+    if(S.order === 'rnd'){
+      const first = list[0].n;
+      shuffle(list);
+      if(list[0].n === first) list.push(list.shift());
+    } else {
+      const k = Math.min(10, list.length - 1);
+      list = list.slice(k).concat(list.slice(0, k));
+    }
+  }
+  session.list = list;
+  session.total = session.done + list.length;
+  session.revealed = false;
+  persistSess();
+  renderFlash();
+  const stage = $('#flashStage');
+  stage.classList.remove('swap');
+  void stage.offsetWidth;
+  stage.classList.add('swap');
+}
+
+function setOrder(v){
+  if(S.order === v) return;
+  S.order = v;
+  save();
+  startSession(true);
+  renderTop();
+  syncOrderBtns();
+}
+
+function syncOrderBtns(){
+  $$('#orderSeg button').forEach(b => b.classList.toggle('on', b.dataset.order === S.order));
 }
 
 function persistSess(){
@@ -1715,7 +1767,12 @@ function init(){
     renderRecite();
   });
 
-  $('#btnShuffle').addEventListener('click', () => { startSession(true); if(!session.list.length) startExtra(); });
+  $('#btnShuffle').addEventListener('click', reshuffle);
+  $('#orderSeg').addEventListener('click', e => {
+    const b = e.target.closest('button[data-order]');
+    if(b) setOrder(b.dataset.order);
+  });
+  syncOrderBtns();
 
   $('#search').addEventListener('input', e => { ls.q = e.target.value; renderList(); });
 
