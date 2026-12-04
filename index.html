@@ -1,0 +1,1680 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="自控简答">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#f3f1ea">
+<meta name="format-detection" content="telephone=no">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAFCElEQVR4nO3dy23bUBBGYTlIISnAPSUVZJUyskoFdk8pIOvsgjSQBQGBkDgKxTuPfy7PtzdgDY/nkvLr5e+f3xdgy4fqTwC6iAMm4oCJOGAiDpiIAybigIk4YCIOmIgDJuKAiThgIg6YiAMm4oCJOGAiDpg+Vn8CNV6/vj/7IT9/fI74TJS9nOHHBA+ksMf0uUwbR1AQlilDmSqO5CAs04QyQxwiTdzrXknvOGSzWOubSNc4WmSx1jGRfnG0y2KtVyKd4midxVqXRHrEMU0Wa/qJqMcxZRZryonoxjF9FmuaiYh+4+1UZVxUX69iHJqTiib4qrWOFcEB5dM5YoQ2B2UsdOagEofORBSITKP+WBEZhKbaI6Z4c1DGY7XzqYyDMvYonFJZHJSxX9WsauKgjGeVTKwgDso4Jn9u2XFQxojk6aXGQRnjMmeYFwdleEmbpMo7pBCUFAdrw1fOPDPioIwICVMNj4My4kTPlnsOmGLjYG1EC51wYByUkSNuzlFxUEamoGlzzwFTSBysjXwRM2dzwOQfB2ujivvk2RwwOcfB2qjlO382B0yecbA2FDheBTYHTG5xsDZ0eF0LNgdMPr8ry9rY9Ovt28iHf/ryfeTDx3/P9qT/NWHc4IVvwSGOuddG3whev74PLg82x62+NbgjjsuFIAyjcfQ9U84QxODJcsbNcYYsXJwojpImBh9Ha50ijogsWl/1nYbeBNO/4XDJonsHh287pt0ch7PonoKjOeN4tgyC2DRbHE9lQROPHb/nELzh2FnGCZs4dtsxyebYk8UJmxg0w89zUEaQ9pvjv2WQxWGN4yCLaF2PFcpIcDAOwUeVq09fvlPGjWPXq9+x8nhnkIWjZscKZWTqtzk2kUWETpuDH9JJ1iaOB2WwNoL0OFasMsgiVJvNgXwN4mBtVFGPgzIKScfx6+3bZgSUkUM6jguPr6V04+BAKacbxybKyCQaB6eJAsU4OFBEKMaxiTLyHYxj/O9NWThQIhy7XnKbgzc2dGh94421IUVuc9xjbVQRioO1oUbrWLnBzqh1fHP4PrBsrg12iYvDV0roWLnH5qglEQcbQpNEHJtYG+WG4oh7nxReRq5R/ebgTJGl+CjLgSKieHPwBKtsNI6I2w42h5fBq1O5OdgQ4upvSG+wNnQ4xMEDraYJ/wEgZ81V+RL1OVZYHmpcrkjl5rh+ZbAtNPn80+GF8p8YPBWvRS73tAIdnnFw56HA8SqwOWByjoPlUct3/mwOmPzjYHlUcZ88mwOmkDhYHvkiZs7mgCkqDpZHpqBpB24O+sgRN+fYY4U+ooVOmHsOmMLjYHnEiZ5txuagjwgJU006VujDV848ueeAKS8OloeXtEmmbg76GJc5w+xjhT5GJE+v4J6DPo7Jn1vNDSl9PKtkYmVPK/SxX9WsKh9l6WOPwikVv89BH4/VzsfzN95G8NtyNxS+bFTeIVWYhQ6RaajEcZGZSDmdOagcK2unPWJ0slgIbY4rtRnlEHzVinFcJCcVSvP1Kh4ra9MfMZpZLNTjWEyZiHIWix5xLKZJRD+LRac4Fq0T6ZLFol8ci3aJ9Mpi0TWORYtEOmax6B3HQjaRvlksZojjSqSS7k1cTRXHWnIo0wSxNm0ca0GhTBnE2iniuHcgl+lTuHfSOLCH6DfeoIA4YCIOmIgDJuKAiThgIg6YiAMm4oCJOGAiDpiIAybigIk4YCIOmIgDpn8y9Nu0swJlOQAAAABJRU5ErkJggg==">
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAFCElEQVR4nO3dy23bUBBGYTlIISnAPSUVZJUyskoFdk8pIOvsgjSQBQGBkDgKxTuPfy7PtzdgDY/nkvLr5e+f3xdgy4fqTwC6iAMm4oCJOGAiDpiIAybigIk4YCIOmIgDJuKAiThgIg6YiAMm4oCJOGAiDpg+Vn8CNV6/vj/7IT9/fI74TJS9nOHHBA+ksMf0uUwbR1AQlilDmSqO5CAs04QyQxwiTdzrXknvOGSzWOubSNc4WmSx1jGRfnG0y2KtVyKd4midxVqXRHrEMU0Wa/qJqMcxZRZryonoxjF9FmuaiYh+4+1UZVxUX69iHJqTiib4qrWOFcEB5dM5YoQ2B2UsdOagEofORBSITKP+WBEZhKbaI6Z4c1DGY7XzqYyDMvYonFJZHJSxX9WsauKgjGeVTKwgDso4Jn9u2XFQxojk6aXGQRnjMmeYFwdleEmbpMo7pBCUFAdrw1fOPDPioIwICVMNj4My4kTPlnsOmGLjYG1EC51wYByUkSNuzlFxUEamoGlzzwFTSBysjXwRM2dzwOQfB2ujivvk2RwwOcfB2qjlO382B0yecbA2FDheBTYHTG5xsDZ0eF0LNgdMPr8ry9rY9Ovt28iHf/ryfeTDx3/P9qT/NWHc4IVvwSGOuddG3whev74PLg82x62+NbgjjsuFIAyjcfQ9U84QxODJcsbNcYYsXJwojpImBh9Ha50ijogsWl/1nYbeBNO/4XDJonsHh287pt0ch7PonoKjOeN4tgyC2DRbHE9lQROPHb/nELzh2FnGCZs4dtsxyebYk8UJmxg0w89zUEaQ9pvjv2WQxWGN4yCLaF2PFcpIcDAOwUeVq09fvlPGjWPXq9+x8nhnkIWjZscKZWTqtzk2kUWETpuDH9JJ1iaOB2WwNoL0OFasMsgiVJvNgXwN4mBtVFGPgzIKScfx6+3bZgSUkUM6jguPr6V04+BAKacbxybKyCQaB6eJAsU4OFBEKMaxiTLyHYxj/O9NWThQIhy7XnKbgzc2dGh94421IUVuc9xjbVQRioO1oUbrWLnBzqh1fHP4PrBsrg12iYvDV0roWLnH5qglEQcbQpNEHJtYG+WG4oh7nxReRq5R/ebgTJGl+CjLgSKieHPwBKtsNI6I2w42h5fBq1O5OdgQ4upvSG+wNnQ4xMEDraYJ/wEgZ81V+RL1OVZYHmpcrkjl5rh+ZbAtNPn80+GF8p8YPBWvRS73tAIdnnFw56HA8SqwOWByjoPlUct3/mwOmPzjYHlUcZ88mwOmkDhYHvkiZs7mgCkqDpZHpqBpB24O+sgRN+fYY4U+ooVOmHsOmMLjYHnEiZ5txuagjwgJU006VujDV848ueeAKS8OloeXtEmmbg76GJc5w+xjhT5GJE+v4J6DPo7Jn1vNDSl9PKtkYmVPK/SxX9WsKh9l6WOPwikVv89BH4/VzsfzN95G8NtyNxS+bFTeIVWYhQ6RaajEcZGZSDmdOagcK2unPWJ0slgIbY4rtRnlEHzVinFcJCcVSvP1Kh4ra9MfMZpZLNTjWEyZiHIWix5xLKZJRD+LRac4Fq0T6ZLFol8ci3aJ9Mpi0TWORYtEOmax6B3HQjaRvlksZojjSqSS7k1cTRXHWnIo0wSxNm0ca0GhTBnE2iniuHcgl+lTuHfSOLCH6DfeoIA4YCIOmIgDJuKAiThgIg6YiAMm4oCJOGAiDpiIAybigIk4YCIOmIgDpn8y9Nu0swJlOQAAAABJRU5ErkJggg==">
+<title>自控原理 · 简答背诵</title>
+<style>
+/* ========== 主题变量 ========== */
+:root{
+  --bg:#f3f1ea; --bgT:rgba(243,241,234,.88); --card:#fffdf9; --ink:#1f2a33; --muted:#7d8790;
+  --line:#e4dfd4; --accent:#1f5f8b; --accent-ink:#ffffff; --soft:#e9eff4;
+  --warm:#b4553c; --warm-bg:#f7e9e3; --amber:#a8792a; --amber-bg:#f6efda; --green:#4d7a55; --green-bg:#e7efe6;
+  --qfs:21px; --afs:15.5px;
+}
+[data-theme="dark"]{
+  --bg:#12161b; --bgT:rgba(18,22,27,.88); --card:#1b2129; --ink:#e7eaee; --muted:#8d9aa6;
+  --line:#2a333d; --accent:#7fb3d5; --accent-ink:#0e1418; --soft:#1e2833;
+  --warm:#d0836b; --warm-bg:#2e2320; --amber:#d3aa5e; --amber-bg:#2c2718; --green:#86ae8c; --green-bg:#1d281f;
+}
+body[data-fs="1"]{--qfs:18px;--afs:14px}
+body[data-fs="3"]{--qfs:24px;--afs:17px}
+
+/* ========== 基础 ========== */
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.7;
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",Arial,sans-serif;
+  padding-bottom:calc(84px + env(safe-area-inset-bottom));
+  transition:background .3s ease,color .3s ease;
+}
+h1,h2,h3,h4{margin:0;font-family:"Songti SC","Noto Serif SC",Georgia,serif;font-weight:600;letter-spacing:.2px}
+p{margin:0}
+button{font-family:inherit;color:inherit}
+.wrap{max-width:840px;margin:0 auto;padding-left:18px;padding-right:18px}
+.muted{color:var(--muted)}
+.hide{display:none !important}
+.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+
+/* ========== 顶栏 ========== */
+.top{
+  position:sticky;top:0;z-index:30;padding-top:env(safe-area-inset-top);
+  background:var(--bgT);border-bottom:1px solid var(--line);
+  -webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);
+}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:11px;padding-bottom:11px}
+.brand h1{font-size:19px}
+.brand .sub{font-size:11.5px;color:var(--muted);margin-top:1px;letter-spacing:.3px}
+.ring{
+  position:relative;width:54px;height:54px;border-radius:50%;flex:none;
+  background:conic-gradient(var(--accent) calc(var(--p,0)*1%), var(--line) 0);
+  display:grid;place-items:center;transition:background .4s ease;
+}
+.ring::after{content:"";position:absolute;inset:4px;border-radius:50%;background:var(--bg)}
+.ring span{position:relative;z-index:1;font-size:11px;font-weight:700;color:var(--accent);letter-spacing:-.2px}
+.ring i{position:relative;z-index:1;font-size:9px;color:var(--muted);font-style:normal;display:block;text-align:center;line-height:1.1}
+
+/* ========== 视图 ========== */
+.view{display:none;padding-top:14px;padding-bottom:10px}
+.view.on{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:translateY(8px) scale(.995)}to{opacity:1;transform:none}}
+
+/* ========== 通用元件 ========== */
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;
+  box-shadow:0 1px 2px rgba(30,40,50,.03),0 10px 30px -24px rgba(30,50,70,.5);
+}
+.btn{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;padding:10px 18px;
+  font-size:14px;transition:transform .12s ease,background .2s ease;cursor:pointer;
+}
+.btn:active{transform:scale(.965)}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:transparent;font-weight:600}
+.btn.ghost{background:transparent}
+.mini{
+  border:1px solid var(--line);background:transparent;border-radius:999px;padding:5px 12px;
+  font-size:12px;color:var(--muted);cursor:pointer;
+}
+.rowline{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:6px 2px 10px;font-size:12.5px;color:var(--muted)}
+.bar{height:3px;background:var(--line);border-radius:3px;overflow:hidden;margin-bottom:16px}
+.bar i{display:block;height:100%;width:0;background:var(--accent);border-radius:3px;transition:width .35s ease}
+.tip{
+  display:flex;align-items:flex-start;gap:10px;font-size:12.5px;line-height:1.6;color:var(--muted);
+  background:var(--soft);border-radius:16px;padding:12px 14px;margin-bottom:14px;
+}
+.tip span{flex:1}
+.tip button{border:0;background:none;color:var(--accent);font-size:12.5px;padding:0;flex:none;cursor:pointer}
+
+.notice{
+  background:var(--warm-bg);color:var(--warm);font-size:12.5px;line-height:1.6;
+  padding:10px 18px;text-align:center;
+}
+/* ========== 闪卡 ========== */
+.qcard{cursor:pointer;animation:pop .3s ease;padding:24px 22px}
+.qmeta{display:flex;align-items:center;gap:6px;font-size:11.5px;color:var(--muted);letter-spacing:.3px}
+.tagcat{color:var(--accent);background:var(--soft);padding:2px 9px;border-radius:999px;font-size:11px;letter-spacing:.4px}
+.qtext{
+  font-family:"Songti SC","Noto Serif SC",Georgia,serif;font-weight:600;
+  font-size:var(--qfs);line-height:1.45;margin:12px 0 2px;
+}
+.ans{font-size:var(--afs);line-height:1.8;border-top:1px dashed var(--line);margin-top:16px;padding-top:14px;animation:fade .28s ease}
+.ans p{margin-bottom:.75em}
+.ans p:last-child{margin-bottom:0}
+.ans b{color:var(--accent);font-weight:600}
+.tap{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:12.5px;margin-top:18px}
+.tap::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--muted);opacity:.6;animation:blink 1.6s infinite}
+@keyframes blink{0%,100%{opacity:.25}50%{opacity:.9}}
+.blank{
+  background:var(--ink);color:transparent;border-radius:5px;padding:0 3px;cursor:pointer;
+  transition:background .2s ease,color .2s ease;
+}
+.blank.on{background:var(--soft);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+.grades{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.grade{
+  border:1px solid transparent;border-radius:16px;padding:14px 6px;display:flex;flex-direction:column;
+  align-items:center;gap:1px;font-size:15px;font-weight:600;cursor:pointer;transition:transform .12s ease;
+}
+.grade:active{transform:scale(.965)}
+.grade small{font-size:10.5px;font-weight:400;opacity:.75}
+.g0{background:var(--warm-bg);color:var(--warm)}
+.g1{background:var(--amber-bg);color:var(--amber)}
+.g2{background:var(--green-bg);color:var(--green)}
+.empty{text-align:center;padding:38px 22px}
+.empty .big{font-size:34px;color:var(--green);line-height:1;margin-bottom:14px}
+.empty h3{font-size:20px;margin-bottom:8px}
+.empty p{font-size:13.5px;color:var(--muted);margin-bottom:20px}
+.empty .row{justify-content:center}
+
+/* ========== 背诵 ========== */
+.sel{
+  appearance:none;border:1px solid var(--line);background:var(--card);color:var(--ink);
+  border-radius:999px;padding:7px 30px 7px 14px;font-size:13px;font-family:inherit;
+  background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);
+  background-position:calc(100% - 15px) 52%,calc(100% - 10px) 52%;
+  background-size:5px 5px,5px 5px;background-repeat:no-repeat;
+}
+.pager{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
+.pager .mid{font-size:12px;color:var(--muted)}
+
+/* ========== 清单 ========== */
+.searchbox{
+  width:100%;border:1px solid var(--line);background:var(--card);color:var(--ink);
+  border-radius:14px;padding:12px 15px;font-size:15px;font-family:inherit;outline:none;
+}
+.searchbox:focus{border-color:var(--accent)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0 6px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{
+  flex:none;border:1px solid var(--line);background:transparent;color:var(--muted);
+  border-radius:999px;padding:6px 14px;font-size:12.5px;cursor:pointer;white-space:nowrap;
+}
+.chip.on{background:var(--ink);color:var(--card);border-color:var(--ink)}
+.item{border-bottom:1px solid var(--line);padding:2px 0}
+.item:last-child{border-bottom:0}
+.ihead{display:flex;align-items:flex-start;gap:10px;padding:14px 4px;cursor:pointer}
+.ino{flex:none;width:30px;font-size:11.5px;color:var(--muted);padding-top:2px;font-variant-numeric:tabular-nums}
+.itxt{flex:1;font-size:15px;line-height:1.55;font-weight:500}
+.idot{flex:none;width:8px;height:8px;border-radius:50%;margin-top:7px;background:var(--line)}
+.idot.s1{background:var(--amber)}
+.idot.s2{background:var(--green)}
+.ibody{display:none;font-size:14px;line-height:1.75;color:var(--ink);padding:0 4px 16px 40px}
+.ibody p{margin-bottom:.7em}
+.ibody p:last-child{margin-bottom:0}
+.item.open .ibody{display:block;animation:fade .2s ease}
+.gsec{font-size:12px;color:var(--muted);margin:18px 4px 4px;letter-spacing:1px}
+.gcount{font-size:11px;color:var(--muted);margin-left:6px}
+
+/* ========== 测验 ========== */
+.setup h3{font-size:19px;margin-bottom:6px}
+.setup p{font-size:13.5px;color:var(--muted);margin-bottom:18px}
+.pick{display:flex;flex-direction:column;gap:10px}
+.pick button{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  border:1px solid var(--line);background:var(--card);border-radius:16px;padding:15px 18px;
+  font-size:15px;text-align:left;cursor:pointer;
+}
+.pick button small{font-size:11.5px;color:var(--muted);font-weight:400}
+.pick button:active{transform:scale(.99)}
+.score{text-align:center;padding:12px 0 4px}
+.score .num{font-size:52px;font-family:"Songti SC",serif;color:var(--accent);line-height:1.1}
+.score .num small{font-size:16px;color:var(--muted)}
+.score p{font-size:13.5px;color:var(--muted);margin-top:4px}
+.wrongrow{display:flex;gap:10px;padding:11px 0;border-bottom:1px solid var(--line);font-size:13.5px;align-items:flex-start}
+.wrongrow:last-child{border-bottom:0}
+.wrongrow i{font-style:normal;color:var(--warm);font-size:11.5px;flex:none;padding-top:2px;font-variant-numeric:tabular-nums}
+
+/* ========== 统计 ========== */
+.statgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:18px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:15px 16px}
+.stat b{display:block;font-size:26px;font-weight:600;font-family:"Songti SC",serif;line-height:1.2}
+.stat span{font-size:11.5px;color:var(--muted)}
+.sec{margin-top:26px}
+.sec h3{font-size:15px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:baseline}
+.cline{display:flex;align-items:center;gap:12px;padding:8px 0;font-size:13px}
+.cline .nm{width:104px;flex:none;color:var(--muted);font-size:12.5px;line-height:1.4}
+.cline .track{flex:1;height:6px;background:var(--line);border-radius:3px;overflow:hidden}
+.cline .track i{display:block;height:100%;background:var(--accent);border-radius:3px}
+.cline .val{width:42px;flex:none;text-align:right;font-size:11.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+.setrow{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}
+.setrow:last-child{border-bottom:0}
+.segbtn{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.segbtn button{border:0;background:transparent;padding:6px 13px;font-size:12.5px;color:var(--muted);cursor:pointer}
+.segbtn button.on{background:var(--ink);color:var(--card)}
+.danger{color:var(--warm);border-color:var(--warm)}
+
+/* ========== 底部导航 ========== */
+.tabbar{
+  position:fixed;left:0;right:0;bottom:0;z-index:40;
+  background:var(--bgT);border-top:1px solid var(--line);
+  -webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);
+  padding-bottom:env(safe-area-inset-bottom);
+}
+.tabs{display:flex;max-width:840px;margin:0 auto}
+.tab{
+  flex:1;border:0;background:none;padding:8px 0 7px;color:var(--muted);
+  display:flex;flex-direction:column;align-items:center;gap:2px;font-size:10px;letter-spacing:.5px;cursor:pointer;
+}
+.tab svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.tab.on{color:var(--accent)}
+
+/* ========== 今日任务卡 ========== */
+.task{padding:16px 18px;margin-bottom:12px}
+.taskrow{display:flex;align-items:flex-end;gap:6px}
+.taskrow > div{flex:1;display:flex;flex-direction:column;gap:1px}
+.taskrow b{font-size:23px;font-family:"Songti SC","Noto Serif SC",serif;line-height:1.2;font-weight:600}
+.taskrow span{font-size:11px;color:var(--muted)}
+.tmin b{color:var(--accent)}
+.task .bar{margin:12px 0 8px}
+.taskfoot{display:flex;justify-content:space-between;gap:10px;font-size:11.5px;color:var(--muted)}
+
+/* ========== 星标 ========== */
+.star{
+  border:0;background:none;padding:6px 2px 6px 10px;flex:none;cursor:pointer;
+  font-size:17px;line-height:1;color:var(--muted);opacity:.75;transition:color .15s,opacity .15s;
+}
+.star.on{color:var(--amber);opacity:1}
+.qmeta .star{margin-left:auto}
+.star.on{color:var(--amber);opacity:1}
+.qcard .qmeta .star{margin-left:auto}
+.ihead .star{padding:4px 2px 4px 8px;font-size:16px}
+
+/* ========== 清单要点模式 ========== */
+.itxtwrap{flex:1;display:flex;flex-direction:column;gap:3px;min-width:0}
+.ikeys{font-size:12px;color:var(--accent);line-height:1.55;letter-spacing:.2px}
+.listbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 2px 10px;flex-wrap:wrap}
+.mini.on{background:var(--ink);color:var(--card);border-color:var(--ink)}
+
+/* ========== 14 天柱状图 ========== */
+.chart{display:flex;gap:5px;height:104px;align-items:stretch}
+.col{flex:1;display:flex;flex-direction:column;height:100%;min-width:0}
+.bararea{flex:1;display:flex;align-items:flex-end}
+.bararea i{display:block;width:100%;background:var(--accent);opacity:.32;border-radius:3px 3px 0 0;min-height:2px;transition:height .3s ease}
+.col.today .bararea i{opacity:1}
+.col span{font-size:9px;color:var(--muted);text-align:center;margin-top:5px;line-height:1}
+.col.today span{color:var(--accent);font-weight:700}
+
+/* ========== 日期输入 ========== */
+.datein{
+  border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;
+  padding:7px 10px;font-size:13px;font-family:inherit;max-width:150px;
+}
+html[data-theme="dark"] .datein{color-scheme:dark;background:var(--soft);border-color:var(--line)}
+
+/* 要点模式：行更紧凑，一屏多看几题 */
+#listWrap.points .ihead{padding:10px 4px}
+#listWrap.points .itxt{font-size:14.5px}
+
+@media (max-width:380px){
+  .qtext{font-size:19px}
+  .grade{font-size:14px;padding:12px 4px}
+}
+</style>
+</head>
+<body data-fs="2">
+
+<header class="top">
+  <div class="wrap topbar">
+    <div class="brand">
+      <h1>自控原理 · 简答</h1>
+      <p class="sub">田玉平《自动控制原理》 · 90 问</p>
+    </div>
+    <div class="ring" id="ring" style="--p:0">
+      <span id="ringNum">0%</span>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- ============ 视图：闪卡 ============ -->
+  <section class="view on wrap" id="v-flash">
+    <div class="tip" id="tip">
+      <span>轻点卡片看答案，再按「忘了 / 模糊 / 会了」自评。系统按记忆曲线安排下次出现。</span>
+      <button id="tipClose">知道了</button>
+    </div>
+    <div class="card task" id="taskCard">
+      <div class="taskrow">
+        <div><b id="taskDue">0</b><span>待复习</span></div>
+        <div><b id="taskNew">0</b><span>今日新题</span></div>
+        <div class="tmin"><b id="taskMin">0</b><span>预计分钟</span></div>
+      </div>
+      <div class="bar"><i id="flashBar"></i></div>
+      <div class="taskfoot"><span id="taskProg">本轮 0 / 0</span><span id="taskTotal">已学 0/90</span></div>
+    </div>
+    <div class="rowline">
+      <span id="flashStat">今日 0 题</span>
+      <button class="mini" id="btnShuffle">换一批</button>
+    </div>
+    <div id="flashStage"></div>
+  </section>
+
+  <!-- ============ 视图：背诵 ============ -->
+  <section class="view wrap" id="v-recite">
+    <div class="rowline">
+      <span class="row" style="gap:8px">
+        <select class="sel" id="reciteCat"></select>
+        <select class="sel" id="reciteState"></select>
+      </span>
+      <button class="mini" id="btnOpenAll">全部揭开</button>
+    </div>
+    <div id="reciteStage"></div>
+  </section>
+
+  <!-- ============ 视图：清单 ============ -->
+  <section class="view wrap" id="v-list">
+    <input class="searchbox" id="search" type="search" placeholder="搜索题目全文，如「幅值裕度」" autocomplete="off">
+    <div class="chips" id="catChips"></div>
+    <div class="listbar">
+      <span class="muted" style="font-size:11.5px">要点模式只留题号、题干和线索词</span>
+      <button class="mini" id="btnPoints">要点模式</button>
+    </div>
+    <div class="card" style="padding:4px 16px" id="listWrap"></div>
+    <p class="muted" style="font-size:12px;text-align:center;margin-top:14px" id="listCount"></p>
+  </section>
+
+  <!-- ============ 视图：测验 ============ -->
+  <section class="view wrap" id="v-quiz">
+    <div id="quizStage"></div>
+  </section>
+
+  <!-- ============ 视图：统计 ============ -->
+  <section class="view wrap" id="v-stats">
+    <div id="statsStage"></div>
+  </section>
+</main>
+
+<nav class="tabbar">
+  <div class="tabs">
+    <button class="tab on" data-v="flash">
+      <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M7 10h6M7 14h9"/></svg>
+      <span>闪卡</span>
+    </button>
+    <button class="tab" data-v="recite">
+      <svg viewBox="0 0 24 24"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="2.6"/></svg>
+      <span>背诵</span>
+    </button>
+    <button class="tab" data-v="list">
+      <svg viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13"/><circle cx="3.6" cy="6" r="1"/><circle cx="3.6" cy="12" r="1"/><circle cx="3.6" cy="18" r="1"/></svg>
+      <span>清单</span>
+    </button>
+    <button class="tab" data-v="quiz">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.4l2.6 2.6L16 9.6"/></svg>
+      <span>测验</span>
+    </button>
+    <button class="tab" data-v="stats">
+      <svg viewBox="0 0 24 24"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>
+      <span>进度</span>
+    </button>
+  </div>
+</nav>
+
+<script>
+'use strict';
+
+/* ============ 题库 ============ */
+const DATA = [
+{n:1, c:'basic', q:'什么是自动控制？', a:[
+  '自动控制是在人不直接参与的情况下，使某些被控量（如飞机的飞行速度和仰角、工业加热炉的炉温等）按指定的规律变化。'
+], k:['不直接参与','被控量','指定的规律']},
+
+{n:2, c:'basic', q:'自动控制系统由哪些基本元件构成？', a:[
+  '以手动控制的电加热炉为例，控制过程分三步：①用眼观察温度计，把炉温读数送入大脑；②在大脑中与给定温度（如 700 ℃）比较，并按比较结果指挥手臂动作；③增加或减小加热电阻丝两端的电压，使炉温尽可能接近给定值。',
+  '一个自动控制系统主要由七类基本元件构成：',
+  '（1）给定元件：给出被控量应取的值，如电位器。',
+  '（2）测量元件：检测被控量的大小，如热电偶、测速电机。',
+  '（3）比较元件：求给定值与实测值之间的误差，如差动放大器、电桥；计算机控制系统中直接作数值计算，可不设专用比较元件。',
+  '（4）放大元件：放大误差信号以驱动执行机构，如电子网络、电机放大器。',
+  '（5）执行元件：执行控制命令、驱动被控对象，电机是典型执行元件。',
+  '（6）校正元件：改善系统的瞬态和稳态性能，可用模拟/数字电路或计算机程序实现。',
+  '（7）能源元件：提供控制系统所需的能量。'
+], k:['给定元件','测量元件','比较元件','放大元件','执行元件','校正元件','能源元件']},
+
+{n:3, c:'basic', q:'什么是反馈控制？', a:[
+  '反馈控制是设计自动控制系统的基本原理之一。所谓反馈，就是把被控输出量反向传递到系统输入端，与给定输入信号比较，用所得的偏差信号对被控量进行控制，使输出量与给定量（参考输入量）之间的偏差尽可能小，即使存在不可预知的扰动也是如此。',
+  '由于信号流程构成闭合回路，这种控制也称为闭环控制；电加热炉炉温控制系统就是典型的闭环控制系统。'
+], k:['反向传递','偏差信号','闭环控制']},
+
+{n:4, c:'basic', q:'什么是顺馈控制（补偿控制）？', a:[
+  '对于某些可以预知或可以测量的扰动，反馈控制并非唯一选择。把预知的或测得的扰动折算到系统输入端，对控制量的大小进行修正，这种控制方法称为补偿控制。',
+  '补偿控制通常比反馈控制简单、经济。它没有在系统中形成信号流程的闭合回路，因此又称顺馈控制（feed-forward control），属于开环控制。',
+  '局限：一般只能抵消一种扰动的作用，对其他扰动不仅无益，反而可能有害。'
+], k:['折算到系统输入端','补偿控制','开环控制','一种扰动']},
+
+{n:5, c:'basic', q:'什么是复合控制？', a:[
+  '在实际系统中，常把顺馈控制与反馈控制结合起来使用，这种控制方案称为复合控制。'
+], k:['顺馈控制与反馈控制','结合']},
+
+{n:6, c:'basic', q:'什么是恒值调节系统？', a:[
+  '恒值调节系统的输入信号是恒定的常量，基本任务是在存在扰动的情况下，使被控制量保持在一个给定的期望值上，例如炉温控制系统、电压控制系统。',
+  '其设计中的主要问题是如何抑制各种使输出量偏离常值的扰动。给定量偶尔需要从一个常值调到另一个常值，此时系统的惯性会影响性能，但改变给定并不频繁，所以惯性不是主要矛盾。'
+], k:['恒定的常量','期望值','抑制','主要矛盾']},
+
+{n:7, c:'basic', q:'什么是随动系统？', a:[
+  '随动系统的输入信号是一个随时间任意变化的函数，其变化规律无法预测。其任务是在存在扰动时，保证被控制量以一定的精度跟随输入信号变化。',
+  '随动系统的被控制量通常是机械位移、速度或加速度。随动系统也称为跟踪系统或伺服系统。'
+], k:['任意变化','无法预测','跟随','伺服系统']},
+
+{n:8, c:'basic', q:'什么是线性系统？什么是非线性系统？', a:[
+  '按输出对输入的响应特性，系统分为线性系统和非线性系统。凡具有叠加性和齐次性的系统称为线性系统，否则为非线性系统。',
+  '叠加性：几个输入同时作用时，总输出等于各输入单独作用所产生响应之和。即若 x1 产生 y1、x2 产生 y2，则 x1+x2 作用于系统时输出为 y1+y2。',
+  '齐次性：输入乘以某一倍数时，输出也在原基础上放大同一倍数。即若 x 产生 y，则 ax 产生 ay。',
+  '从数学模型看，用线性方程（线性微分方程、差分方程或代数方程）描述的是线性系统，用非线性方程描述的是非线性系统。'
+], k:['叠加性','齐次性','线性方程','非线性方程']},
+
+{n:9, c:'basic', q:'什么是定常系统？什么是时变系统？', a:[
+  '按是否含有参数随时间变化的元件，系统分为定常系统和时变系统。',
+  '定常系统又称时不变系统：系统自身性质不随时间变化。系统响应的性态只取决于输入信号的性态和系统特性，与输入施加的时刻无关，即若输入 x(t) 产生 y(t)，则输入延时 τ 后成为 x(t−τ)，输出为 y(t−τ)。',
+  '时变系统中含有时变元件，数学模型中的某些参数随时间变化。例如航天卫星在飞行各阶段因燃料不断减少，质量随时间变化，是时变对象。'
+], k:['时不变系统','不随时间变化','延时','质量随时间变化']},
+
+{n:10, c:'basic', q:'什么是连续系统？什么是离散系统？', a:[
+  '按系统中信号的特点，系统分为连续（时间）系统和离散（时间）系统。',
+  '连续系统各部分的信号均是时间变量的连续函数，通常用微分方程建立数学模型。',
+  '若系统中某处或多处的信号为脉冲序列或数码形式，在时间上是离散的，则称为离散系统，常采用差分方程建立数学模型。'
+], k:['连续函数','微分方程','脉冲序列','差分方程']},
+
+{n:11, c:'basic', q:'对控制系统的基本要求是什么？', a:[
+  '可概括为：在保证稳定性的前提下，具有快速性、平稳性和准确性。',
+  '三者常常互相牵制：提高快速性可能引起强烈振荡；改善平稳性可能使过渡过程变长、精度下降。如何分析和解决这些矛盾，设计出符合要求的系统，正是自动控制理论面临的重要任务。'
+], k:['稳定性','快速性','平稳性','准确性','互相牵制']},
+
+{n:12, c:'model', q:'典型测试信号有哪些？各自的定义与拉氏变换是什么？', a:[
+  '（1）脉冲函数：δ(t) 为理想脉冲，冲量值为 1 时称为单位脉冲函数，实际中不存在，工程上用实际脉冲近似。单位脉冲的拉氏变换为 1，Z 变换也为 1。',
+  '（2）阶跃函数：r(t)=R·1(t)，R 为阶跃值；R=1 时为单位阶跃函数，其一阶导数为 δ(t)。单位阶跃的拉氏变换为 1/s，Z 变换为 z/(z−1)。',
+  '（3）斜坡函数（速度函数）：r(t)=v·t，v 为斜率即速度；v=1 时为单位斜坡，一阶导数为单位阶跃。单位斜坡的拉氏变换为 1/s²，Z 变换为 Tz/(z−1)²。',
+  '（4）加速度函数（抛物线函数）：r(t)=a·t²/2，a 为加速度；a=1 时为单位加速度，一阶导数为单位斜坡。单位加速度的拉氏变换为 1/s³，Z 变换为 T²z(z+1)/[2(z−1)³]。'
+], k:['脉冲函数','阶跃函数','斜坡函数','加速度函数','1/s²','1/s³']},
+
+{n:13, c:'model', q:'简述数学模型及其分类。', a:[
+  '数学模型是描述系统各变量之间关系的一个或一组方程式。它使我们能暂时离开系统的物理特性，在一般意义下研究控制系统的普遍规律；把普遍规律用于具体系统时，仍要充分注意其物理特性。',
+  '由于控制系统是动态系统，描述它的基本工具是微分方程或差分方程，这类模型称为时域模型。对线性系统，利用拉普拉斯变换和傅里叶变换可把时域模型转换为频域模型，两者各有千秋。',
+  '若模型着重描述输入量与输出量之间的数学关系，称为输入-输出模型；若着重描述输入量与内部状态、内部状态与输出量之间的关系，则称为状态空间模型。两种模型在一定条件下可以互相转化。'
+], k:['方程式','时域模型','频域模型','输入-输出模型','状态空间模型']},
+
+{n:14, c:'model', q:'系统建模的方法有哪些？', a:[
+  '两种：一是根据系统运行机理建模（机理建模）；二是根据输入、输出数据建模，如系统辨识。'
+], k:['运行机理','输入、输出数据','系统辨识']},
+
+{n:15, c:'model', q:'简述机理建模的步骤。', a:[
+  '（1）建立物理模型：实际系统过于复杂，为分析与设计总要作一些理想化假设，理想化的物理系统称为物理模型。例如把电子放大器看成理想线性放大环节、把轨道控制中的卫星看成质点。但理想化有范围：放大器超出线性区就要考虑饱和非线性；卫星在姿态控制中则要考虑天线和太阳能帆板的柔性。',
+  '（2）列写原始方程：利用牛顿定律、基尔霍夫电流和电压定律、能量守恒定律等，建立各物理量之间的数学关系。',
+  '（3）选定系统的输入量、输出量及状态变量（仅建立状态空间模型时需要），消去中间变量，建立输入-输出模型或状态空间模型。'
+], k:['物理模型','原始方程','消去中间变量','状态变量']},
+
+{n:16, c:'model', q:'常见的物理系统建模有哪些？', a:[
+  '机械系统（质量-弹簧-阻尼器系统，含直线运动与旋转运动）、电路系统（电阻、电容、电感）、机电系统（机械与电磁耦合）以及液位系统。'
+], k:['机械系统','电路系统','机电系统','液位系统']},
+
+{n:17, c:'model', q:'传递函数如何定义？', a:[
+  '在零初始条件下，系统输出信号的拉普拉斯变换与输入信号的拉普拉斯变换之比，称为系统的传递函数，即 G(s)=C(s)/R(s)。'
+], k:['零初始条件','拉普拉斯变换','G(s)=C(s)/R(s)']},
+
+{n:18, c:'model', q:'传递函数有哪些性质？', a:[
+  '（1）只适用于描述线性定常系统。',
+  '（2）是系统的数学模型，和微分方程一样刻画输入量与输出量之间的动态变化关系；不同的物理系统可以具有相同的传递函数。',
+  '（3）表征系统本身的一种属性，即输出与输入之间的函数关系，与输入信号的大小和性质无关。',
+  '（4）是系统单位脉冲响应的拉普拉斯变换。输入为单位脉冲 δ(t) 时 R(s)=1，故 C(s)=G(s)，其拉氏反变换就是单位脉冲响应。'
+], k:['线性定常系统','相同的传递函数','与输入信号的大小和性质无关','单位脉冲响应']},
+
+{n:19, c:'block', q:'方框图的串联及负载效应是什么？', a:[
+  '串联是把第一个环节的输出信号作为第二个环节的输入，第二个环节的输出即整个系统的输出。两个环节 G1(s)、G2(s) 串联，则 G(s)=G1(s)G2(s)；推广到 n 个环节，G=G1G2…Gn，即串联系统的传递函数等于各环节传递函数之积。',
+  '串联中每个环节应相互独立：后一环节的串入不应改变前一环节的输入输出关系，否则称后一环节对前一环节具有“负载效应”。传递函数不应受负载（输出）大小影响。两个 RC 网络直接相连时，后级成为前级的负载，实际传递函数不等于两者单独传递函数之积，这就是负载效应。'
+], k:['G1(s)G2(s)','传递函数之积','负载效应','相互独立']},
+
+{n:20, c:'block', q:'方框图的并联是什么？', a:[
+  '并联时各环节输入相同、输出相加，故 G(s)=G1(s)+G2(s)；推广到 n 个环节，G=G1+G2+…+Gn，即并联系统的传递函数等于各环节传递函数之和。'
+], k:['G1(s)+G2(s)','传递函数之和']},
+
+{n:21, c:'block', q:'方框图的反馈连接是什么？', a:[
+  '从输入到输出的通道称前向通道（G），从输出到相加点的通道称反馈通道（H），两者构成闭合回路。闭环传递函数为 Φ(s)=G(s)/[1+G(s)H(s)]；组成闭合回路的各串联环节之积 GH 称为开环传递函数。',
+  '按反馈信号在相加点的极性分为负反馈和正反馈；H(s)=1 时称为单位反馈。1+G(s)H(s)=0 称为系统的闭环特征方程。'
+], k:['前向通道','反馈通道','Φ(s)=G(s)/[1+G(s)H(s)]','开环传递函数','闭环特征方程']},
+
+{n:22, c:'block', q:'反馈对系统内部参数扰动有什么抑制效果？', a:[
+  '无反馈时，输出变化量直接由内部扰动引起；有反馈时，闭环输出因内部扰动引起的变化量比开环减小 1/[1+G(s)H(s)] 倍。因此反馈系统对系统内部参数扰动有较好的抑制作用。'
+], k:['1/[1+G(s)H(s)]','抑制作用']},
+
+{n:23, c:'block', q:'反馈对系统外部干扰有什么抑制效果？', a:[
+  '扰动作用下，闭环系统的输出响应比开环减小 1/[1+G(s)H(s)] 倍（扰动作用点在前向通道时），因此负反馈能有效抑制外部干扰对输出的影响。'
+], k:['1/[1+G(s)H(s)]','外部干扰']},
+
+{n:24, c:'block', q:'典型环节的传递函数有哪些？', a:[
+  '（1）放大（比例）环节：c=K·r，G(s)=K，输出按一定比例复现输入。',
+  '（2）惯性环节：T·dc/dt+c=K·r，G(s)=K/(Ts+1)，含储能元件，对突变输入不能立即复现，T 为时间常数。',
+  '（3）积分环节：c=(1/T)∫r dt，G(s)=1/(Ts)（常写 1/s）。',
+  '（4）微分环节：c=T·dr/dt，G(s)=Ts。理想微分是非因果的，实际物理系统中得不到，用来执行微分作用的环节都是近似的。',
+  '（5）延迟（时滞）环节：c(t)=r(t−τ)，G(s)=e^(−τs)，是超越函数，可认为有无穷多个零点和极点。',
+  '（6）振荡环节：G(s)=ωn²/(s²+2ζωn s+ωn²)，有一对共轭复极点，不能简单看成两个惯性环节的串联。'
+], k:['G(s)=K','K/(Ts+1)','1/(Ts)','非因果','e^(−τs)','ωn²/(s²+2ζωn s+ωn²)']},
+
+{n:25, c:'block', q:'什么是方框图化简？', a:[
+  '系统方框图复杂时，为求某两个变量（通常是输入与输出）之间的传递函数，常对方框图作等效化简。',
+  '所谓等效化简，是指化简前后所感兴趣的输入、输出信号之间的传递函数保持不变，而其内部结构则不一定是等价的。'
+], k:['等效化简','传递函数保持不变','内部结构']},
+
+{n:26, c:'block', q:'简述信号流图。', a:[
+  '信号流图是表示复杂系统的又一种图示方法，其基本单元有两个：节点和支路。',
+  '节点用圆圈表示，代表系统中的变量；变量之间的因果关系用有向线段表示，称为支路，信号沿箭头指明的方向传递；两个变量之间的因果关系式称为增益，标在相应支路的旁边。'
+], k:['节点','支路','增益','有向线段']},
+
+{n:27, c:'freq', q:'简述频率特性函数的定义。', a:[
+  '在线性定常系统输入端施加频率为 ω 的正弦信号，系统稳定时，输出经过一段时间后趋于稳态正弦信号，其与输入的幅值比、相角差只与 ω 有关。',
+  '稳态输出与输入的复数比记为 G(jω)=|G(jω)|∠G(jω)，称为系统的频率特性函数；|G(jω)| 称幅频特性函数，∠G(jω) 称相频特性。',
+  '幅频特性反映输出与输入幅值之比随 ω 的变化，相频特性反映输出与输入相角之差随 ω 的变化；它与输入正弦信号的幅值、相角均无关。'
+], k:['正弦信号','G(jω)','幅频特性','相频特性']},
+
+{n:28, c:'freq', q:'微分方程、传递函数、频率特性函数三种模型的关系是什么？', a:[
+  '微分方程（时域）——在零初始条件下取拉普拉斯变换→传递函数 G(s)（复频域）——令 s=jω→频率特性 G(jω)（频域）。',
+  '三者描述同一个线性定常系统，可以相互转换：频率特性是传递函数在 s=jω 时的特例，传递函数是微分方程经拉氏变换的结果。'
+], k:['零初始条件','拉普拉斯变换','s=jω','特例']},
+
+{n:29, c:'freq', q:'奈奎斯特图与伯德图的定义是什么？', a:[
+  '（1）极坐标频率特性图（奈奎斯特图）：把角频率 ω 当作参量，在极坐标平面上绘出 G(jω) 的图形，即频率特性的奈奎斯特图。',
+  '（2）对数坐标频率特性图（伯德图）：在同一张图上把幅频特性和相频特性分别画成两条曲线，横轴为对数频率 lgω。对数幅频特性为 L(ω)=20lg|G(jω)|（单位 dB），对数相频特性为 ∠G(jω)，两者统称对数频率特性。'
+], k:['极坐标','参量','20lg|G(jω)|','两条曲线']},
+
+{n:30, c:'freq', q:'典型环节的奈奎斯特图与伯德图各是什么形状？', a:[
+  '（1）放大环节 G=K：幅频恒为 K、相频恒为 0°，奈氏图为正实轴上 (K, j0) 的一个点；伯德图中幅频是高度 20lgK 的水平线，相频与 0° 线重合。',
+  '（2）积分环节 G=1/(jω)：幅值由 ∞ 变到 0、相位恒为 −90°，奈氏图是虚轴下半轴，由无穷远指向原点；对数幅频为斜率 −20dB/dec 的直线，在 ω=1 处过 0dB，相频为 −90° 水平线。',
+  '（3）微分环节 G=jω：幅值由 0 变到 ∞、相位恒为 +90°，奈氏图是虚轴上半轴；对数幅频斜率为 +20dB/dec，在 ω=1 处过 0dB，相频为 +90°。',
+  '（4）惯性环节 G=1/(1+jTω)：奈氏图为第四象限的半圆，ω 从 0 到 ∞ 时由 (1, j0) 到原点；对数幅频 −20dB/dec，相频由 0° 到 −90°。一阶微分环节与之互为倒数，伯德图关于横坐标轴对称，奈氏图是实部恒为 1 的射线。',
+  '（5）振荡环节：奈氏图起于 (K, j0)，ω=ωn 时与负虚轴相交（ζ 越小交点离原点越远），ω→∞ 时止于原点并与负实轴相切；存在谐振频率 ωr 和谐振峰值 Mr。二阶微分环节与它关于横轴对称。',
+  '（6）延迟环节 e^(−jωτ)：幅值恒为 1，相位 −ωτ 随 ω 线性下降，奈氏图是以原点为圆心、半径为 1 的单位圆。'
+], k:['正实轴','虚轴下半轴','−20dB/dec','半圆','单位圆']},
+
+{n:31, c:'freq', q:'奈奎斯特图与伯德图怎么绘制？', a:[
+  '（1）奈奎斯特图：把频率特性写成 G(jω)=Re[G(jω)]+jIm[G(jω)]，对每个 ω 求出实部、虚部并标出位置；或对每个 ω 求出幅值 |G(jω)| 与相角 ∠G(jω)，在极坐标图上标出。',
+  '（2）伯德图：若开环传递函数由若干典型环节串联而成，则 L(ω)=Σ20lg|Gi(jω)|，φ(ω)=Σ∠Gi(jω)。即把各典型环节的对数幅频特性和对数相频特性相叠加即可。'
+], k:['实部、虚部','幅值','相叠加']},
+
+{n:32, c:'freq', q:'什么是最小相位系统？什么是非最小相位系统？', a:[
+  '若系统开环传递函数在右半 s 平面上没有零点，也没有极点，称为最小相位系统；反之，若在右半 s 平面有零点或（和）极点，则称为非最小相位系统。'
+], k:['右半 s 平面','零点','极点']},
+
+{n:33, c:'freq', q:'有延迟环节的系统为什么属于非最小相位系统？', a:[
+  '有延迟环节的系统也属于非最小相位系统。因为 e^(−τs) 可用幂级数展开，展开式各项系数正负相间，故必有零点位于右半 s 平面。'
+], k:['幂级数','正负相间','右半 s 平面']},
+
+{n:34, c:'freq', q:'最小相位系统与非最小相位系统的幅频、相频特性是什么关系？', a:[
+  '最小相位系统的对数幅频特性与对数相频特性具有一一对应关系：给定幅频特性，只有唯一的一条相频特性与之对应。',
+  '非最小相位系统则不然，给定幅频特性，与之对应的相频特性不唯一。',
+  '因此，对最小相位系统，只要知道对数幅频特性就可以唯一写出传递函数；对非最小相位系统，必须幅频、相频都已知才能确定传递函数。用伯德图分析最小相位系统时，只画对数幅频特性就足够；也可用实验测得的幅频数据反求传递函数。'
+], k:['一一对应','不唯一','唯一写出传递函数','只画对数幅频特性']},
+
+{n:35, c:'sample', q:'什么是采样控制系统？', a:[
+  '作用在系统上的信号不是连续变化的，而是一串脉冲，即某些变量是时间的离散函数；同时系统中另一些变量（如炉温）仍是时间的连续函数。这类系统统称为采样控制系统。'
+], k:['一串脉冲','离散函数','连续函数']},
+
+{n:36, c:'sample', q:'采样控制系统中 A/D 转换器的作用是什么？', a:[
+  'A/D 转换器把连续的模拟信号转换为离散的数字信号，包括两个过程：',
+  '一是采样过程：每隔 T 秒对连续信号采样一次，得到采样后的离散信号；',
+  '二是量化过程：把采样值表示成最小二进制单位的整数倍，成为数字信号，量化后的编码过程也称编码。'
+], k:['采样过程','量化过程','编码']},
+
+{n:37, c:'sample', q:'采样控制系统中 D/A 转换器的作用是什么？', a:[
+  'D/A 转换器把离散的数字信号转换为连续的模拟信号，也包含两个过程：',
+  '一是解码过程：把离散数字信号转换为离散的模拟信号；',
+  '二是复现过程：把离散模拟信号经过保持后转换成连续的模拟信号。'
+], k:['解码过程','复现过程','保持']},
+
+{n:38, c:'sample', q:'什么是采样器？', a:[
+  '把连续信号转变为离散信号的过程称为采样过程，实现该过程的装置称为采样器或采样开关。'
+], k:['采样过程','采样开关']},
+
+{n:39, c:'sample', q:'采样频率如何选择？（香农采样定理）', a:[
+  '采样频率越高，连续信号的信息丢失越少；采样频率过低（采样周期过长）则会丢失较多信息，由脉冲序列就不能恢复原连续信号。',
+  '香农采样定理：当采样角频率 ωs > 2ωmax（ωmax 为连续信号的最高频率）时，采样信号的频谱不发生混叠，保留原信号的频谱，用一个带宽为 ωs/2 的理想低通滤波器即可恢复原连续信号；若 ωs < 2ωmax，则不能获得不失真的原信号。'
+], k:['ωs > 2ωmax','混叠','低通滤波器']},
+
+{n:40, c:'sample', q:'什么是保持器？', a:[
+  '把离散信号转换为连续信号的过程称为信号的恢复，该过程靠保持器实现。从频谱分析看，保持器的作用正是一个低通滤波器：它在低频打开一个适当的窗口，从采样脉冲信号的频谱中截取原连续信号的频谱。'
+], k:['信号的恢复','低通滤波器','窗口']},
+
+{n:41, c:'sample', q:'什么是零阶保持器？它的作用是什么？', a:[
+  '最简单的保持器是零阶保持器（ZOH），其脉冲响应是幅值为 1、宽度为 T 的矩形脉冲，传递函数为 G0(s)=(1−e^(−Ts))/s，频率特性为 G0(jω)=T·[sin(ωT/2)/(ωT/2)]·e^(−jωT/2)。',
+  '作用：把采样得到的脉冲信号保持一个采样周期，转换成阶梯状的连续信号。它本质上是低通滤波器，但会引入相位滞后；由于实现最简单，工程上广泛采用（比一阶或高阶保持器简单得多）。'
+], k:['零阶保持器','(1−e^(−Ts))/s','阶梯','相位滞后']},
+
+{n:42, c:'sample', q:'采样系统的差分方程如何描述？', a:[
+  '连续系统的运动用微分方程刻画，采样系统的运动通常用差分方程描述。设采样周期为 T，n 阶采样系统可写成前向差分方程，它描述 k 时刻输出值与此时刻之前的输出值、输入值之间的关系；因为用到当前时刻滞后的输入输出值，该模型称为预测模型。',
+  '系统定常（时不变）时，把时间平移若干周期，可得到等效的后向差分方程。'
+], k:['差分方程','前向差分','预测模型','后向差分']},
+
+{n:43, c:'sample', q:'什么是脉冲传递函数？', a:[
+  '在输入和输出初值为零的情况下，对线性离散系统的差分方程两端取 Z 变换，可得 G(z)=C(z)/R(z)，称为系统的脉冲传递函数。',
+  '与连续系统的传递函数一样，脉冲传递函数与输入量、输出量的具体形式无关，只取决于系统本身；前向差分与后向差分模型在零初始条件下求得的脉冲传递函数是一致的。'
+], k:['Z 变换','G(z)=C(z)/R(z)','只取决于系统本身']},
+
+{n:44, c:'sample', q:'采样系统的串联如何求脉冲传递函数？', a:[
+  '两个环节之间加同步采样器时，串联后的脉冲传递函数等于两个环节脉冲传递函数之积，即 G(z)=G1(z)G2(z)。',
+  '若两环节直接串联、中间没有同步采样器，则应把它们看成一个整体，先求 G1(s)G2(s) 再取 Z 变换，即 G(z)=Z[G1(s)G2(s)]，一般不等于 G1(z)G2(z)。'
+], k:['同步采样器','G1(z)G2(z)','Z[G1(s)G2(s)]']},
+
+{n:45, c:'sample', q:'采样系统的并联如何求脉冲传递函数？', a:[
+  '并联采样系统各支路输入相同、输出相加，故并联后总的脉冲传递函数等于各支路脉冲传递函数之和，即 G(z)=G1(z)+G2(z)。'
+], k:['各支路','之和']},
+
+{n:46, c:'sample', q:'闭环系统的脉冲传递函数是什么？', a:[
+  '闭环采样系统由前向通道脉冲传递函数 G(z) 和反馈通道 H(z) 构成，闭环脉冲传递函数为 Φ(z)=G(z)/[1+G(z)H(z)]。',
+  '与连续系统类似，1+G(z)H(z)=0 称为离散系统的特征方程。'
+], k:['Φ(z)=G(z)/[1+G(z)H(z)]','特征方程']},
+
+{n:47, c:'stable', q:'连续时间系统稳定性的代数判据有哪些？', a:[
+  '劳斯判据和霍尔维茨判据。'
+], k:['劳斯判据','霍尔维茨判据']},
+
+{n:48, c:'stable', q:'离散时间系统稳定性的代数判据有哪些？', a:[
+  '（1）利用双线性变换把 s 平面映射到 z 平面，再将劳斯-霍尔维茨判据用于离散时间系统；',
+  '（2）朱利判据：由特征方程系数构造朱利阵。离散线性定常系统稳定的充分必要条件是特征根全部位于 z 平面单位圆内，可由朱利阵元素满足的一组约束条件判定。'
+], k:['双线性变换','朱利判据','单位圆内']},
+
+{n:49, c:'stable', q:'系统根轨迹的定义是什么？', a:[
+  '当开环传递函数的开环增益 K（或根轨迹增益 K*）从 0 变化到 ∞ 时，闭环系统特征方程的根在复平面上变化的轨迹，称为系统的根轨迹。',
+  '根轨迹方程是复数方程，可分解为幅值条件和幅角条件两个方程：|G(s)H(s)|=1，∠G(s)H(s)=(2k+1)π。'
+], k:['开环增益','特征方程的根','轨迹']},
+
+{n:50, c:'stable', q:'绘制根轨迹的法则有哪些？', a:[
+  '包括：根轨迹的分支数（等于开环极点数 n）、对称性（关于实轴对称）、起点（开环极点）和终点（开环零点，其余趋向无穷远）；实轴上的根轨迹（其右侧实数零、极点总数为奇数的区段）；根轨迹的渐近线（n−m 条，过重心、按夹角分布）；分离点和会合点；根轨迹与虚轴的交点；出射角和入射角。'
+], k:['分支数','对称性','起点','渐近线','分离点','出射角']},
+
+{n:51, c:'stable', q:'根轨迹的幅值条件和幅角条件是什么？', a:[
+  '幅值条件：|G(s)H(s)|=1；幅角条件：∠G(s)H(s)=(2k+1)π（k=0, ±1, ±2, …）。',
+  '复平面上的点若同时满足两式，就是闭环特征方程的根，即根轨迹上的点。',
+  '注意：幅值条件只是必要条件，满足幅值条件的点未必在根轨迹上；幅角条件才是充分必要条件——根轨迹上所有点满足幅角条件，满足幅角条件的点也都在根轨迹上。绘制法则多由幅角条件推出。'
+], k:['|G(s)H(s)|=1','(2k+1)π','必要条件','充分必要条件']},
+
+{n:52, c:'stable', q:'离散系统与连续系统的根轨迹稳定性判定有何不同？', a:[
+  '离散系统根轨迹的稳定性要看特征根是否位于 z 平面的单位圆内；连续系统根轨迹则看特征根是否位于 s 平面的左半平面。'
+], k:['单位圆内','左半平面']},
+
+{n:53, c:'stable', q:'劳斯-霍尔维茨判据、根轨迹图与奈奎斯特判据有何区别？', a:[
+  '劳斯-霍尔维茨判据使用闭环特征方程，根轨迹图使用开环传递函数，二者都必须知道系统的闭环或开环传递函数，而实际中有些系统的传递函数写不出来。',
+  '奈奎斯特判据利用开环频率特性分析闭环稳定性，不仅能判断闭环系统是否稳定，还能指出稳定的程度（稳定裕度）。'
+], k:['闭环特征方程','开环传递函数','开环频率特性','稳定的程度']},
+
+{n:54, c:'stable', q:'叙述奈奎斯特稳定性判据。', a:[
+  '设开环传递函数在右半 s 平面内有 P 个极点，奈奎斯特曲线对 (−1, j0) 点的包围次数为 N（逆时针为正、顺时针为负），则闭环特征方程在右半 s 平面内的根数为 Z=P−2N。',
+  '若 Z=0，闭环系统在右半 s 平面无极点，系统稳定；否则不稳定。'
+], k:['P 个极点','(−1, j0)','Z=P−2N','Z=0']},
+
+{n:55, c:'stable', q:'什么是截止频率？', a:[
+  '使 |G(jω)|=1（即 L(ω)=0 dB）的频率称为系统的截止频率，用 ωc 表示。'
+], k:['|G(jω)|=1','0 dB','ωc']},
+
+{n:56, c:'stable', q:'什么是相位裕度？', a:[
+  '把负实轴转到与向量 G(jωc) 相重合所需的角度就是相位裕度 γ，逆时针为正、顺时针为负，即 γ=180°+∠G(jωc)。',
+  '物理意义：如果系统对频率为 ωc 的信号的相位滞后再增加 γ，系统将处于临界稳定状态。'
+], k:['负实轴','γ=180°+∠G(jωc)','临界稳定']},
+
+{n:57, c:'stable', q:'什么是幅值裕度？', a:[
+  '设 ∠G(jωg)=−180° 时的频率为 ωg，定义 Kg=1/|G(jωg)| 为系统的幅值裕度。对最小相位系统，Kg>1 时闭环系统稳定。',
+  '物理意义：如果开环增益再增大 Kg 倍，系统将处于临界稳定状态。用分贝表示时为 20lgKg，称为对数幅值稳定裕度（增益裕度）。'
+], k:['−180°','Kg=1/|G(jωg)|','Kg>1','20lgKg']},
+
+{n:58, c:'stable', q:'代数判据能否分析系统内部稳定性？', a:[
+  '稳定性的代数判据（连续系统的劳斯-霍尔维茨判据、离散系统的朱利判据）以及根轨迹法、奈奎斯特判据，都基于系统的输入-输出模型，研究的都是极点分布问题，能判断的是输入-输出稳定性，不能直接用于分析内部稳定性；而且只适用于线性定常系统，不能用于分析非线性系统和时变系统。'
+], k:['输入-输出模型','极点分布','内部稳定性','线性定常系统']},
+
+{n:59, c:'time', q:'什么是时域响应、瞬态响应和稳态响应？', a:[
+  '系统受外加作用所引起的随时间变化的输出信号，称为系统的时域响应。它由瞬态响应和稳态响应两部分组成。',
+  '瞬态响应（动态响应）：系统从初始状态到最终状态之间的响应过程，用瞬态性能指标刻画其动态品质。',
+  '稳态响应：时间 t 趋于无穷大时系统的输出（或状态），通常用稳态误差刻画，反映系统的精度。'
+], k:['时域响应','瞬态响应','稳态响应','稳态误差']},
+
+{n:60, c:'time', q:'什么是瞬态性能指标？', a:[
+  '瞬态性能指控制系统在过渡过程中输出（或状态）响应的瞬态行为。所谓过渡过程，是指系统在外部输入信号作用下从一个稳态转移到另一个稳态的过程。'
+], k:['过渡过程','一个稳态','另一个稳态']},
+
+{n:61, c:'time', q:'阶跃信号为什么作为最常用的输入信号？', a:[
+  '在控制系统中，阶跃信号被当作对系统性能考验最为严重的输入信号。若系统对该类输入信号的响应良好，则对其他信号的响应一般也是良好的，因此常用阶跃响应评价系统的动态性能。'
+], k:['考验最为严重','响应良好','评价系统']},
+
+{n:62, c:'time', q:'常用的瞬态性能指标有哪些？如何定义？', a:[
+  '（1）上升时间 tr：输出响应第一次达到稳态值所需的时间；考虑不敏感区或允许误差，有时定义为从稳态值的 10% 上升到 90% 所需的时间，后者也适用于非振荡过程。',
+  '（2）峰值时间 tp：输出响应超过稳态值达到第一个峰值所需的时间。',
+  '（3）最大超调量（超调量）σ%：瞬态过程中输出响应的最大值超过稳态值的百分数，σ%=[y(tp)−y(∞)]/y(∞)×100%。',
+  '（4）调节时间（过渡时间）ts：输出响应偏离稳态值达到规定的允许误差范围（一般取 ±5% 或 ±2%），并且以后不再超出此范围所需的最小时间。',
+  '（5）振荡次数 N：在调节时间内，输出在稳态值上下振荡的次数。',
+  '其中上升时间、峰值时间、调节时间表示过程进行的快慢，是快速性指标；超调量和振荡次数反映振荡激烈程度，是平稳性指标。最常用的是超调量和调节时间。'
+], k:['上升时间','峰值时间','超调量','调节时间','振荡次数']},
+
+{n:63, c:'time', q:'典型一阶系统的瞬态性能如何？', a:[
+  '典型一阶系统传递函数为 Φ(s)=1/(Ts+1)，T 为时间常数，物理上可表示 RC 电路或加热过程。单位阶跃响应为 c(t)=1−e^(−t/T)，是单调上升曲线。',
+  '（1）快速性：调节时间 ts=3T（±5%）或 4T（±2%）；t=T 时达稳态值 63.2%，2T 达 86.5%，3T 达 95%，4T 达 98.2%。初始时刻斜率为 1/T，为最大变化率。',
+  '（2）平稳性：一阶系统无超调量，σ%=0，平稳性好。',
+  '因此，对一阶惯性系统不必求时域响应，仅凭唯一特征参数 T 就可完成瞬态性能分析；也可用实验方法由响应曲线测定 T。'
+], k:['1/(Ts+1)','3T','4T','无超调量','时间常数']},
+
+{n:64, c:'time', q:'典型二阶系统的瞬态性能指标如何？', a:[
+  '典型二阶系统闭环传递函数 Φ(s)=ωn²/(s²+2ζωn s+ωn²)，特征方程 s²+2ζωn s+ωn²=0，特征根随阻尼比 ζ 不同而不同。',
+  '1、欠阻尼（0<ζ<1）：单位阶跃响应为衰减正弦振荡，c(t)=1−e^(−ζωn t)/√(1−ζ²)·sin(ωd t+β)，ωd=ωn√(1−ζ²) 为阻尼振荡频率。指标：上升时间 tr=(π−β)/ωd；峰值时间 tp=π/ωd；超调量 σ%=e^(−ζπ/√(1−ζ²))×100%；调节时间 ts≈3/(ζωn)（±5%）或 4/(ζωn)（±2%）；振荡次数 N 与 ζ 有关（ζ 越大 N 越少）。',
+  '2、临界阻尼（ζ=1）：响应为无超调的单调上升曲线。',
+  '3、过阻尼（ζ>1）：响应含两个衰减指数项；ζ 远大于 1 时，远离虚轴的极点衰减极快，可忽略，系统近似为一阶系统，Φ(s)≈1/(T1 s+1)。',
+  '4、无阻尼（ζ=0）：等幅正弦振荡，振荡频率为 ωn。'
+], k:['ζ','ωd=ωn√(1−ζ²)','tr=(π−β)/ωd','tp=π/ωd','σ%=e^(−ζπ/√(1−ζ²))×100%','ts≈3/(ζωn)']},
+
+{n:65, c:'time', q:'引入微分器如何改善控制系统的瞬态性能？', a:[
+  '引入微分控制可以反映误差信号的变化趋势，提前给出修正信号，从而加快瞬态响应、减小超调量、减轻振荡；缺点是微分作用对噪声敏感。'
+], k:['变化趋势','提前给出修正信号','减小超调量','噪声敏感']},
+
+{n:66, c:'time', q:'什么是闭环主导极点？', a:[
+  '在输出响应中，系数大而且衰减慢的函数项在瞬态过程中起主要作用。对高阶系统，若存在一对离虚轴最近的共轭复数极点且其周围没有零点，其他闭环极点与虚轴的距离比它们大 5 倍以上，则这对极点在响应中衰减最慢、系数相对很大，系统的单位阶跃响应形式和瞬态性能指标主要由它们决定。',
+  '这对共轭复数极点称为闭环主导极点，具有主导极点的高阶系统可近似为二阶系统。'
+], k:['离虚轴最近','周围没有零点','5 倍以上','二阶系统']},
+
+{n:67, c:'error', q:'系统误差如何定义？', a:[
+  '控制系统的误差是指系统的希望输出量与实际输出量之差，即 e(t)=r(t)−c(t)（单位反馈时）。'
+], k:['希望输出量','实际输出量','之差']},
+
+{n:68, c:'error', q:'什么是稳态误差？', a:[
+  '稳态误差是指时间 t 趋于无穷大时的误差，数学描述为 ess=lim(t→∞) e(t)。工程实际中可粗略认为，调节时间 ts 之后的误差就是稳态误差。'
+], k:['t 趋于无穷大','lim(t→∞) e(t)','调节时间']},
+
+{n:69, c:'error', q:'什么是偏差？', a:[
+  '反馈系统是按偏差控制的系统。所谓偏差，是指输入信号与反馈信号之差。对单位反馈系统，偏差信号为 ε(t)=r(t)−c(t)。'
+], k:['按偏差控制','输入信号与反馈信号','之差']},
+
+{n:70, c:'error', q:'偏差和误差有什么区别？', a:[
+  '对单位反馈系统，给定信号 r(t) 就是希望输出量，即希望输出等于给定，因此误差与偏差相等，e(t)=ε(t)，稳态偏差就是稳态误差。',
+  '对非单位反馈系统，偏差为 ε=r−b，但给定信号并不直接等于希望输出量，反馈信号也不直接等于输出信号，因此偏差和误差不一样。把非单位反馈系统等效变换后，等效给定输入反映希望的输出值，等效误差就是系统的误差，两者相差 1/H(0) 倍，即 ess=εss/H(0)。',
+  '所以稳态性能分析中常以偏差代替误差研究；不特别指明时，提到的稳态误差实际上就是稳态偏差。'
+], k:['单位反馈','非单位反馈','1/H(0)','稳态偏差']},
+
+{n:71, c:'error', q:'开环系统类型如何定义？', a:[
+  '设开环传递函数为 G(s)=K·(…)/[s^v·(…)]，按其中积分环节的个数 v 定义：v=0 称为 0 型系统；v=1 称为 I 型系统；v=2 称为 II 型系统。v 也称为系统的无差度。'
+], k:['积分环节的个数','0 型系统','I 型系统','无差度']},
+
+{n:72, c:'error', q:'什么是稳态的三要素？', a:[
+  '系统稳态误差 ess 主要由三方面确定：',
+  '（1）输入信号的类型（阶跃、斜坡、抛物线）；',
+  '（2）系统的开环增益 K；',
+  '（3）系统的无差度 v（积分环节个数）。',
+  '这三者合称稳态的三要素。'
+], k:['输入信号的类型','开环增益 K','无差度']},
+
+{n:73, c:'error', q:'阶跃输入作用下的稳态误差及静态位置误差系数是什么？', a:[
+  '静态位置误差系数 Kp=lim(s→0) G(s)，单位阶跃输入下的稳态误差 ess=1/(1+Kp)。',
+  '0 型系统 Kp=K，ess=1/(1+K)；I 型及以上系统 Kp=∞，ess=0。'
+], k:['Kp=lim(s→0) G(s)','1/(1+Kp)','ess=0']},
+
+{n:74, c:'error', q:'斜坡输入作用下的稳态误差及静态速度误差系数是什么？', a:[
+  '静态速度误差系数 Kv=lim(s→0) sG(s)，单位斜坡输入下的稳态误差 ess=1/Kv。',
+  '0 型系统 Kv=0，ess=∞；I 型系统 Kv=K，ess=1/K；II 型及以上系统 Kv=∞，ess=0。'
+], k:['Kv=lim(s→0) sG(s)','1/Kv','ess=∞']},
+
+{n:75, c:'error', q:'抛物线输入作用下的稳态误差及静态加速度误差系数是什么？', a:[
+  '静态加速度误差系数 Ka=lim(s→0) s²G(s)，单位抛物线输入下的稳态误差 ess=1/Ka。',
+  '0 型、I 型系统 Ka=0，ess=∞；II 型系统 Ka=K，ess=1/K。'
+], k:['Ka=lim(s→0) s²G(s)','1/Ka','II 型']},
+
+{n:76, c:'error', q:'减小或消除稳态误差的措施有哪些？', a:[
+  '（1）增大系统的开环增益，或增大扰动作用点之前系统前向通道的增益；',
+  '（2）在系统的前向通道或主反馈通道设置串联积分环节（提高系统型别）。'
+], k:['增大系统的开环增益','串联积分环节','前向通道']},
+
+{n:77, c:'design', q:'什么是系统综合？什么是系统校正？', a:[
+  '自动控制系统的设计大体有两种方式：',
+  '第一种：预先给出某种设计指标（通常以严格数学形式给出），然后确定某种控制形式，通过解析方法找到满足预定指标的最优（或次优）控制器，通常称为系统综合。',
+  '第二种：制定期望性能指标，据此计算期望的开环特性，再与期望的开环特性比较实际的开环特性，根据比较结果在开环系统中增加某种校正装置，并计算其参数，通常称为系统校正。'
+], k:['系统综合','系统校正','期望的开环特性','校正装置']},
+
+{n:78, c:'design', q:'性能指标如何提出？分哪两类？', a:[
+  '性能指标通常由使用单位或被控对象的设计制造单位提出。不同系统要求不同：调速系统对平稳性和稳态精度要求较高，随动系统则侧重快速性。指标应符合实际需要和可能，追求过高不仅增加经济费用，还可能超出系统强度极限而导致设计失败。',
+  '性能指标主要有两种提法：时域指标和频域指标。针对时域指标用根轨迹法比较方便，针对频域指标用频域法更为直接。'
+], k:['使用单位','时域指标','频域指标','根轨迹法']},
+
+{n:79, c:'design', q:'时域性能指标有哪些？', a:[
+  '（1）稳态性能指标：无静差度（系统型别）、典型输入（单位阶跃、单位斜坡、单位抛物线）作用下的稳态误差 ess 或静态误差系数 Kp、Kv、Ka；扰动引起的稳态误差也属于稳态性能指标。',
+  '（2）瞬态性能指标：主要是调节时间 ts 和超调量 σ%；此外上升时间、延迟时间、峰值时间、振荡次数等也属于瞬态指标。为简化设计，通常只用 ts 和 σ% 来刻画瞬态性能。'
+], k:['稳态性能指标','瞬态性能指标','调节时间 ts','超调量 σ%']},
+
+{n:80, c:'design', q:'频域性能指标有哪些？', a:[
+  '频域指标包括开环频域指标和闭环频域指标。',
+  '（1）开环频域指标：截止角频率 ωc、相角稳定裕度 γ、增益稳定裕度 Kg。',
+  '（2）闭环频域指标：闭环谐振峰值 Mr、谐振角频率 ωr 以及带宽频率 ωb。ωb 是指闭环幅频特性衰减到零频幅值的 0.707 倍时的频率。带宽选择很重要：ωb 过小，系统不能准确复现输入信号；ωb 过大，会引入过强的噪声干扰。'
+], k:['截止角频率','相角稳定裕度','增益稳定裕度','谐振峰值','带宽频率']},
+
+{n:81, c:'design', q:'什么是串联校正？什么是反馈校正？', a:[
+  '校正装置串联在系统前向通道中，称为串联校正。为减小功率损耗，串联校正装置一般接在系统误差测量点之后、放大器之前，即低功率部分。',
+  '校正装置接在系统的局部反馈通道中，称为反馈校正。'
+], k:['前向通道','低功率','局部反馈通道']},
+
+{n:82, c:'design', q:'什么是前馈校正？', a:[
+  '前馈校正又称顺馈校正，是在系统主反馈回路之外采用的校正方式，作用通常有两种：',
+  '（1）对参考输入信号进行整形和滤波，此时校正装置接在参考输入信号之后、主反馈作用点之前的前向通道上；',
+  '（2）对扰动信号进行测量、转换后接入系统，形成一条附加的对扰动影响进行补偿的通道。'
+], k:['主反馈回路之外','整形和滤波','补偿的通道']},
+
+{n:83, c:'design', q:'什么是复合校正？根轨迹法校正中增极点、增零点、偶极子各有什么影响？', a:[
+  '复合校正是指在系统中同时采用串联（或反馈）校正和前馈校正。',
+  '根轨迹法校正的要点：',
+  '（1）增加极点：使根轨迹向右方移动，降低系统的相对稳定性，增加调节时间。',
+  '（2）增加零点：使根轨迹向左方移动，提高相对稳定性，减小调节时间；相当于增加微分控制，引入超前量，加快瞬态响应。',
+  '（3）增加开环偶极子：偶极子指相距很近的一对开环零、极点，它们到其他零极点的矢量近似相等，在模条件和幅角条件中相互抵消，几乎不改变根轨迹形状，对稳定性和瞬态性能几乎无影响；但若偶极子靠近原点，会较大地改变开环增益，从而明显影响稳态性能。'
+], k:['复合校正','向右方移动','向左方移动','开环偶极子','开环增益']},
+
+{n:84, c:'design', q:'根轨迹校正的步骤是什么？', a:[
+  '（1）根据给定的瞬态性能指标确定主导极点的位置；',
+  '（2）绘制未校正系统的根轨迹。若希望的主导极点不在根轨迹上，说明仅靠调整增益不能满足要求，需要增加校正装置改造根轨迹，使其通过希望的主导极点；',
+  '（3）校正后的根轨迹通过希望的主导极点后，还要检验相应的开环增益是否满足稳态性能要求。若不满足，可在原点附近增加开环偶极子来调节开环增益，同时保持根轨迹仍通过希望的主导极点。'
+], k:['主导极点','根轨迹','开环增益','开环偶极子']},
+
+{n:85, c:'design', q:'什么是系统校正的频率特性法？', a:[
+  '系统校正的频率特性法，是通过校正系统的开环频率特性，使闭环系统满足指定的瞬态和稳态性能指标。'
+], k:['开环频率特性','瞬态和稳态']},
+
+{n:86, c:'design', q:'开环频率特性与时域性能指标有什么关系？', a:[
+  '总体上，频率特性的低频段表征系统的稳态性能，中频段表征瞬态性能，高频段反映系统抗高频干扰的能力。',
+  '低频段：ω→0 时 |G|≈K/ω^v，对应 L(ω)=20lgK−v·20lgω。起主要作用的是比例环节和积分环节，因此由低频段容易确定静态误差系数和积分环节个数（系统型别）。',
+  '中频段：指截止频率 ωc 附近的区段，其斜率和宽度反映动态响应的平稳性和快速性。中频段斜率为 −20dB/dec 且占据一定宽度时，系统有较好的瞬态性能和较大的稳定裕度。',
+  '高频段：指离 ωc 较远的频段，反映系统抗高频噪声的能力。'
+], k:['低频段','中频段','高频段','−20dB/dec']},
+
+{n:87, c:'design', q:'比较超前校正和滞后校正。', a:[
+  '（1）超前校正主要利用校正装置的超前相角，使校正后系统的相位裕度增大，因此最大超前角频率应选在校正后系统的截止频率 ωc 附近。',
+  '（2）超前校正使中高频幅值增大，校正后的截止频率比校正前大，增大了系统通频带宽，快速性更好。',
+  '（3）增加的超前角一般不可过大（通常不大于 60°），否则最大超前角频率要选得很大，使高频幅值增加过大，加强高频噪声干扰，系统无法正常工作。',
+  '（4）滞后校正主要利用中高频幅值衰减的特性，使校正后截止频率下降，从而达到增大相角裕度的目的。值得指出，增大的相角裕度并不是校正装置附加的，而是挖掘了原系统固有的潜力。',
+  '（5）为减小滞后相角对相角裕度的负面影响，滞后环节的最大滞后角频率应选在低频段，并远离校正后的截止频率 ωc。',
+  '（6）滞后校正实际上改善的是稳态性能，因为它允许系统有较大的开环增益。'
+], k:['超前相角','截止频率','滞后相角','稳态性能']},
+
+{n:88, c:'design', q:'比例、积分、微分控制规律各有什么作用？', a:[
+  '比例（P）控制：调整开环增益，提高系统稳态精度，加快响应速度。物理意义是反映当前偏差的大小，即时对偏差作出反应。',
+  '积分（I）控制：提高系统型别，减小或消除稳态误差，改善稳态性能，但会影响系统稳定性。物理意义是反映偏差的累计过程，用于消除稳态误差、提高控制精度。',
+  '微分（D）控制：具有预测作用，使系统响应速度变快、超调减小、振荡减轻。物理意义是反映误差变化趋势，提前修正，但对噪声敏感。'
+], k:['比例（P）控制','积分（I）控制','微分（D）控制','预测作用']},
+
+{n:89, c:'design', q:'PID 控制器的参数如何整定？', a:[
+  '方法一：响应曲线法（开环整定）。通过 S 形响应的转折点画切线，确定该直线与时间轴、与稳态值直线的交点，得到延迟时间 τ 和时间常数 T，把对象近似为带延时的一阶系统；再用齐格勒-尼柯尔斯给出的经验公式确定 Kp、Ti、Td。整定后 PID 控制器有一个位于原点的极点和一对零点。',
+  '方法二：振荡法（临界比例度法）。先只加比例控制，使 Kp 从 0 增大到临界值 Ku——即系统首次出现持续振荡时的增益，测出振荡周期 Tu，再按 Z-N 经验公式求 Kp、Ti、Td。',
+  '方法三：继电器振荡法。用继电环节替代比例控制器，自动激发极限环振荡获取临界周期，再用经验公式整定，是临界比例度法的改进，免去人工调试。',
+  '方法四：衰减曲线法。调整比例作用使过渡过程出现 4:1 的衰减比，记录比例参数和振荡周期，再由经验公式计算参数，安全性高。'
+], k:['响应曲线法','振荡法','继电器振荡法','衰减曲线法']},
+
+{n:90, c:'design', q:'离散系统的校正方法有哪些？', a:[
+  '离散系统的校正可以采用 z 平面上的根轨迹法或频率特性法，也可以采用数字控制器的直接设计法，如最少拍设计。'
+], k:['z 平面','根轨迹法','频率特性法','最少拍']},
+
+/*__DATA__*/
+];
+
+const CATS = [
+  {id:'basic', name:'基本概念'},
+  {id:'model', name:'数学模型'},
+  {id:'block', name:'方框图与信号流图'},
+  {id:'freq',  name:'频率特性'},
+  {id:'sample',name:'采样系统'},
+  {id:'stable',name:'稳定性与根轨迹'},
+  {id:'time',  name:'时域响应'},
+  {id:'error', name:'稳态误差'},
+  {id:'design',name:'校正与 PID'}
+];
+
+/* ============ 存档 ============ */
+const KEY = 'ctrl_jd_v1';
+const INTERVAL = [0, 1, 2, 4, 8, 16];        // 常规：盒 0-5 的复习间隔（天）
+const INTERVAL_EXAM = [0, 1, 2, 3, 5, 7];    // 备考：考前 15 天压缩间隔
+function intervals(){ return examInfo() ? INTERVAL_EXAM : INTERVAL; }
+
+function loadState(){
+  let s = {};
+  try { s = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch(e){ s = {}; }
+  return Object.assign({box:{}, due:{}, seen:{}, wrong:{}, history:{}, star:{}, exam:'', theme:'auto', font:2, intro:false}, s);
+}
+let S = loadState();
+function save(){ try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){} }
+
+/* ============ 小工具 ============ */
+const $  = (s, r=document) => r.querySelector(s);
+const $$ = (s, r=document) => Array.from(r.querySelectorAll(s));
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const pad = n => String(n).padStart(2,'0');
+/* 学习日以凌晨 4 点为界：0:00-4:00 仍算前一天 */
+function studyDate(){ const d = new Date(); d.setHours(d.getHours() - 4); return d; }
+function dstr(d){ d = d || studyDate(); return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate()); }
+function endOfDay(){
+  const n = new Date();
+  const t = new Date(n.getFullYear(), n.getMonth(), n.getDate(), 4, 0, 0, 0);
+  if(n.getTime() >= t.getTime()) t.setDate(t.getDate() + 1);
+  return t.getTime() - 1;
+}
+function todayRec(){
+  const k = dstr();
+  if(!S.history[k]) S.history[k] = {r:0, g:0, n:0};
+  return S.history[k];
+}
+function mastery(){
+  const ok = DATA.filter(d => (S.box[d.n]||0) >= 3).length;
+  return DATA.length ? Math.round(ok / DATA.length * 100) : 0;
+}
+function boxOf(n){ return S.box[n] === undefined ? -1 : S.box[n]; }
+
+/* ============ 备考模式：考试日期与倒排 ============ */
+function examInfo(){
+  if(!S.exam) return null;
+  const p = String(S.exam).split('-').map(Number);
+  if(p.length !== 3 || !p[0] || !p[1] || !p[2]) return null;
+  const exam = new Date(p[0], p[1]-1, p[2], 0, 0, 0, 0);
+  const limit = new Date(p[0], p[1]-1, p[2]-1, 23, 59, 59, 999).getTime();
+  const today = studyDate(); today.setHours(0,0,0,0);
+  return { exam: exam, limit: limit, days: Math.round((exam - today) / 86400000) };
+}
+function examDaysText(){
+  const e = examInfo();
+  if(!e) return '';
+  if(e.days > 0) return '距考试 ' + e.days + ' 天';
+  if(e.days === 0) return '今天考试';
+  return '考试已过 ' + (-e.days) + ' 天';
+}
+/* 复习排期不得晚于考试前一天 23:59 */
+function clampDue(ts){
+  const e = examInfo();
+  if(!e) return ts;
+  if(Date.now() >= e.limit) return ts;   // 考试已过，不再压缩
+  return Math.min(ts, e.limit);
+}
+/* 每日新题额度：按到「考试前 10 天」的剩余天数摊分 */
+function newQuota(){
+  const e = examInfo();
+  if(!e) return 30;
+  const left = DATA.filter(d => S.box[d.n] === undefined).length;
+  if(!left) return 0;
+  const cutoff = new Date(e.exam.getFullYear(), e.exam.getMonth(), e.exam.getDate() - 10);
+  const today = studyDate(); today.setHours(0,0,0,0);
+  const daysLeft = Math.ceil((cutoff - today) / 86400000);
+  if(daysLeft <= 0) return left;
+  return Math.max(5, Math.ceil(left / Math.max(1, daysLeft)));
+}
+function starOf(n){ return S.star[n] ? 1 : 0; }
+function starBtn(n){
+  return '<button class="star' + (S.star[n] ? ' on' : '') + '" data-star="' + n + '" aria-label="标记重点">' +
+         (S.star[n] ? '★' : '☆') + '</button>';
+}
+function toggleStar(n){
+  if(S.star[n]) delete S.star[n]; else S.star[n] = 1;
+  save();
+  renderFlash();
+  if($('#v-recite').classList.contains('on')) renderRecite();
+  if($('#v-list').classList.contains('on')) renderList();
+}
+
+/* ============ 外观 ============ */
+function applyTheme(){
+  const auto = window.matchMedia('(prefers-color-scheme: dark)');
+  const t = S.theme === 'auto' ? (auto.matches ? 'dark' : 'light') : S.theme;
+  document.documentElement.dataset.theme = t;
+  const meta = document.querySelector('meta[name=theme-color]');
+  if(meta) meta.content = t === 'dark' ? '#12161b' : '#f3f1ea';
+}
+function setTheme(v){ S.theme = v; save(); applyTheme(); renderStats(); }
+function setFont(v){ S.font = v; save(); document.body.dataset.fs = v; renderStats(); }
+
+function startedCount(){ return DATA.filter(d => S.box[d.n] !== undefined).length; }
+function renderTop(){
+  const n = startedCount();
+  const p = DATA.length ? Math.round(n / DATA.length * 100) : 0;
+  $('#ring').style.setProperty('--p', p);
+  $('#ringNum').textContent = p + '%';
+  $('#ring').title = '已学 ' + n + ' / ' + DATA.length + ' 题';
+}
+
+/* ============ 视图切换 ============ */
+const VIEWS = ['flash','recite','list','quiz','stats'];
+function go(v){
+  VIEWS.forEach(k => $('#v-'+k).classList.toggle('on', k === v));
+  $$('.tab').forEach(b => b.classList.toggle('on', b.dataset.v === v));
+  if(v === 'flash')  renderFlash();
+  if(v === 'recite') renderRecite();
+  if(v === 'list')   renderList();
+  if(v === 'quiz')   renderQuiz();
+  if(v === 'stats')  renderStats();
+  window.scrollTo(0,0);
+}
+
+/* ============ 答案渲染（含关键词遮挡） ============ */
+function clozeText(text, keys){
+  let h = esc(text);
+  (keys||[]).forEach(k => {
+    const ek = esc(k);
+    const i = h.indexOf(ek);
+    if(i > -1) h = h.slice(0,i) + '<span class="blank">' + ek + '</span>' + h.slice(i + ek.length);
+  });
+  return h;
+}
+function renderAnswer(d, withCloze){
+  return d.a.map(p => '<p>' + (withCloze ? clozeText(p, d.k) : esc(p)) + '</p>').join('');
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('.blank');
+  if(b) b.classList.toggle('on');
+});
+
+/* ============ 闪卡 ============ */
+let session = { list:[], done:0, revealed:false, total:0 };
+
+function buildQueue(){
+  const e = endOfDay();
+  const t = todayRec();
+  const quota = Math.max(0, newQuota() - (t.n || 0));   // 今日额度，扣掉今天已学新题
+  const due = DATA.filter(d => S.box[d.n] !== undefined && (S.due[d.n]||0) <= e)
+                  .sort((a,b) => (S.due[a.n]||0) - (S.due[b.n]||0));
+  const fresh = DATA.filter(d => S.box[d.n] === undefined)
+                    .sort((a,b) => (starOf(b.n) - starOf(a.n)) || (a.n - b.n))   // ★ 优先，其余按题号
+                    .slice(0, quota);
+  // 到期复习与新题交替出现
+  const out = [];
+  while(due.length || fresh.length){
+    if(due.length) out.push(due.shift());
+    if(fresh.length) out.push(fresh.shift());
+  }
+  return out;
+}
+
+function startSession(){
+  session.list = buildQueue();
+  session.done = 0;
+  session.total = session.list.length;
+  session.revealed = false;
+  renderFlash();
+}
+
+function startExtra(){
+  const pool = DATA.filter(d => S.box[d.n] !== undefined && (S.due[d.n]||0) > endOfDay());
+  const src = (pool.length ? pool : DATA).slice();
+  shuffle(src);
+  session.list = src.slice(0, 10);
+  session.done = 0;
+  session.total = session.list.length;
+  session.revealed = false;
+  renderFlash();
+}
+
+function renderFlash(){
+  const stage = $('#flashStage');
+  const t = todayRec();
+
+  /* 今日任务卡 */
+  const dueN = DATA.filter(d => S.box[d.n] !== undefined && (S.due[d.n]||0) <= endOfDay()).length;
+  const leftNew = DATA.filter(d => S.box[d.n] === undefined).length;
+  const newN = Math.min(leftNew, Math.max(0, newQuota() - (t.n || 0)));
+  $('#taskDue').textContent = dueN;
+  $('#taskNew').textContent = newN;
+  $('#taskMin').textContent = Math.round((dueN + newN) * 0.8);
+  $('#taskProg').textContent = '本轮 ' + session.done + ' / ' + session.total;
+  $('#taskTotal').textContent = '已学 ' + startedCount() + '/' + DATA.length;
+
+  const all = session.total || 1;
+  $('#flashBar').style.width = Math.round(session.done / all * 100) + '%';
+
+  const dist = examDaysText();
+  $('#flashStat').textContent = dist
+    ? dist + ' · 今日 ' + (t.r||0) + ' 题'
+    : '今日 ' + (t.r||0) + ' 题 · 已学 ' + startedCount() + '/' + DATA.length;
+
+  const rest = session.list.length;
+  if(!rest){
+    stage.innerHTML =
+      '<div class="card empty">' +
+        '<div class="big">✓</div>' +
+        '<h3>这一轮过完了</h3>' +
+        '<p>今天已复习 ' + (t.r||0) + ' 题。间隔重复会把该复习的题再送回来。</p>' +
+        '<div class="row">' +
+          '<button class="btn primary" onclick="startExtra()">再抽 10 题</button>' +
+          '<button class="btn" onclick="go(\'quiz\')">去测验</button>' +
+        '</div>' +
+        '<p style="margin-top:16px;font-size:12px">今天的额度已用完，想多看可去「背诵」或「清单」。</p>' +
+      '</div>';
+    return;
+  }
+
+  const d = session.list[0];
+  const cat = CATS.find(c => c.id === d.c);
+  const b = S.box[d.n];
+  const lvl = b === undefined ? '新题' : '记忆盒 ' + b;
+
+  stage.innerHTML =
+    '<div class="card qcard" id="qcard">' +
+      '<div class="qmeta">' +
+        '<span class="tagcat">' + (cat ? cat.name : '') + '</span>' +
+        '<span>第 ' + d.n + ' 题</span><span>·</span><span>' + lvl + '</span>' +
+        starBtn(d.n) +
+      '</div>' +
+      '<div class="qtext">' + esc(d.q) + '</div>' +
+      (session.revealed
+        ? '<div class="ans">' + renderAnswer(d, false) + '</div>'
+        : '<div class="tap">轻点显示答案</div>') +
+    '</div>' +
+    '<div class="grades' + (session.revealed ? '' : ' hide') + '">' +
+      '<button class="grade g0" onclick="grade(\'forgot\')"><span>忘了</span><small>5 分钟后再来</small></button>' +
+      '<button class="grade g1" onclick="grade(\'vague\')"><span>模糊</span><small>很快再复习</small></button>' +
+      '<button class="grade g2" onclick="grade(\'good\')"><span>会了</span><small>拉长间隔</small></button>' +
+    '</div>';
+
+  const card = $('#qcard');
+  card.addEventListener('click', ev => {
+    if(ev.target.closest('.blank') || ev.target.closest('[data-star]')) return;
+    if(!session.revealed){ session.revealed = true; renderFlash(); }
+  });
+}
+
+function grade(g){
+  const d = session.list.shift();
+  if(!d) return;
+  const n = d.n, b = S.box[n], t = todayRec();
+
+  if(b === undefined) t.n = (t.n||0) + 1;
+
+  if(g === 'forgot'){
+    S.box[n] = 0;
+    S.due[n] = clampDue(Date.now() + 5*60*1000);
+    S.wrong[n] = (S.wrong[n]||0) + 1;
+  } else if(g === 'vague'){
+    S.box[n] = Math.max(0, b || 0);
+    S.due[n] = clampDue(Date.now() + (b === undefined ? 4*3600*1000 : 86400000));
+  } else {
+    const nb = Math.min(5, (b || 0) + 1);
+    S.box[n] = nb;
+    S.due[n] = clampDue(Date.now() + intervals()[nb] * 86400000);
+    if(S.wrong[n] && nb >= 3) delete S.wrong[n];
+  }
+
+  t.r = (t.r||0) + 1;
+  if(g === 'good') t.g = (t.g||0) + 1;
+  S.seen[n] = (S.seen[n]||0) + 1;
+
+  save();
+  session.done++;
+  session.revealed = false;
+  renderFlash();
+  renderTop();
+}
+
+/* ============ 背诵 ============ */
+const STATES = [
+  {id:'all',    name:'全部状态'},
+  {id:'new',    name:'未开始'},
+  {id:'weak',   name:'待加强'},
+  {id:'mid',    name:'巩固中'},
+  {id:'strong', name:'已掌握'},
+  {id:'wrong',  name:'易错'},
+  {id:'star',   name:'★ 重点'}
+];
+let rec = { i:0, cat:'all', state:'all', open:false };
+
+function recList(){
+  return DATA.filter(d => {
+    if(rec.cat !== 'all' && d.c !== rec.cat) return false;
+    const x = boxOf(d.n);
+    if(rec.state === 'new')    return x < 0;
+    if(rec.state === 'weak')   return x === 0;
+    if(rec.state === 'mid')    return x > 0 && x < 3;
+    if(rec.state === 'strong') return x >= 3;
+    if(rec.state === 'wrong')  return (S.wrong[d.n]||0) > 0;
+    if(rec.state === 'star')   return !!S.star[d.n];
+    return true;
+  });
+}
+
+function resetRecFilter(){
+  rec.cat = 'all'; rec.state = 'all'; rec.i = 0;
+  const a = $('#reciteCat'), b = $('#reciteState');
+  if(a) a.value = 'all';
+  if(b) b.value = 'all';
+  renderRecite();
+}
+
+function renderRecite(){
+  const list = recList();
+  if(rec.i >= list.length) rec.i = Math.max(0, list.length - 1);
+  const stage = $('#reciteStage');
+  if(!list.length){
+    stage.innerHTML =
+      '<div class="card empty"><div class="big">∅</div><h3>这个筛选下没有题</h3>' +
+      '<p>换个分类或状态，或者清除筛选重新看。</p>' +
+      '<div class="row"><button class="btn primary" onclick="resetRecFilter()">清除筛选</button></div></div>';
+    return;
+  }
+
+  const d = list[rec.i];
+  const cat = CATS.find(c => c.id === d.c);
+  const b = boxOf(d.n);
+
+  stage.innerHTML =
+    '<div class="card">' +
+      '<div class="qmeta">' +
+        '<span class="tagcat">' + (cat ? cat.name : '') + '</span>' +
+        '<span>第 ' + d.n + ' 题</span><span>·</span>' +
+        '<span>' + (b < 0 ? '未开始' : b >= 3 ? '已掌握' : b === 0 ? '待加强' : '巩固中') + '</span>' +
+        starBtn(d.n) +
+      '</div>' +
+      '<div class="qtext">' + esc(d.q) + '</div>' +
+      '<div class="ans">' + renderAnswer(d, !rec.open) + '</div>' +
+      '<div class="pager">' +
+        '<button class="btn ghost" onclick="recStep(-1)">上一题</button>' +
+        '<span class="mid">' + (rec.i+1) + ' / ' + list.length + ' · 点黑条揭开</span>' +
+        '<button class="btn ghost" onclick="recStep(1)">下一题</button>' +
+      '</div>' +
+    '</div>' +
+    '<p class="muted" style="font-size:12px;text-align:center;margin-top:14px">关键词已遮住，先在脑中补全，再点开核对。</p>';
+}
+
+function recStep(k){
+  const list = recList();
+  rec.i = (rec.i + k + list.length) % list.length;
+  renderRecite();
+  window.scrollTo(0,0);
+}
+
+/* ============ 清单 ============ */
+let ls = { q:'', cat:'all', points:false, open:new Set() };
+
+function togglePoints(){
+  ls.points = !ls.points;
+  ls.open.clear();
+  renderList();
+}
+
+function renderChips(){
+  $('#catChips').innerHTML =
+    '<button class="chip' + (ls.cat==='all'?' on':'') + '" data-cat="all">全部 90</button>' +
+    CATS.map(c => '<button class="chip' + (ls.cat===c.id?' on':'') + '" data-cat="' + c.id + '">' + c.name + '</button>').join('');
+}
+
+function renderList(){
+  renderChips();
+  const q = ls.q.trim().toLowerCase();
+  let arr = DATA.filter(d => ls.cat === 'all' || d.c === ls.cat);
+  if(q){
+    arr = arr.filter(d =>
+      d.q.toLowerCase().includes(q) ||
+      String(d.n) === q ||
+      d.a.join('').toLowerCase().includes(q) ||
+      (d.k||[]).some(k => k.toLowerCase().includes(q))
+    );
+  }
+
+  if(!arr.length){
+    $('#listWrap').innerHTML = '<div class="empty"><p>没有匹配的题目</p></div>';
+    $('#listCount').textContent = '';
+    return;
+  }
+
+  let html = '', lastCat = null;
+  arr.forEach(d => {
+    if(d.c !== lastCat){
+      lastCat = d.c;
+      const cat = CATS.find(c => c.id === d.c);
+      const num = DATA.filter(x => x.c === d.c).length;
+      html += '<div class="gsec"><span>' + (cat?cat.name:'') + '</span><span class="gcount">' + num + ' 题</span></div>';
+    }
+    const b = boxOf(d.n);
+    const dot = b < 0 ? '' : (b >= 3 ? ' s2' : ' s1');
+    const open = ls.open.has(d.n);
+    const keysLine = (ls.points && d.k && d.k.length)
+      ? '<span class="ikeys">' + d.k.map(esc).join(' · ') + '</span>' : '';
+    html +=
+      '<article class="item' + (open?' open':'') + '" data-n="' + d.n + '">' +
+        '<div class="ihead">' +
+          '<span class="ino">' + pad(d.n) + '</span>' +
+          '<span class="itxtwrap"><span class="itxt">' + esc(d.q) + '</span>' + keysLine + '</span>' +
+          '<i class="idot' + dot + '"></i>' +
+          starBtn(d.n) +
+        '</div>' +
+        '<div class="ibody">' + renderAnswer(d, false) + '</div>' +
+      '</article>';
+  });
+  $('#listWrap').innerHTML = html;
+  $('#listWrap').classList.toggle('points', ls.points);
+  $('#listCount').textContent = '共 ' + arr.length + ' 题 · 绿点已掌握，黄点在巩固' + (ls.points ? ' · 点题行看完整答案' : '');
+  const pb = $('#btnPoints');
+  if(pb){
+    pb.classList.toggle('on', ls.points);
+    pb.textContent = ls.points ? '要点模式：开' : '要点模式';
+  }
+}
+
+/* ============ 测验 ============ */
+let qz = { list:[], i:0, ok:0, revealed:false, running:false, wrongs:[], title:'', mode:'', cat:'' };
+
+function shuffle(a){ for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
+
+/* 薄弱混合：错题 → 盒 0-2 → ★，不足 20 随机补 */
+function weakPool(){
+  const picked = new Set();
+  const take = arr => {
+    shuffle(arr);
+    for(const d of arr){
+      if(picked.size >= 20) break;
+      picked.add(d.n);
+    }
+  };
+  take(DATA.filter(d => (S.wrong[d.n]||0) > 0 && boxOf(d.n) < 3));
+  take(DATA.filter(d => boxOf(d.n) >= 0 && boxOf(d.n) <= 2));
+  take(DATA.filter(d => S.star[d.n]));
+  if(picked.size < 20) take(DATA.slice());
+  return DATA.filter(d => picked.has(d.n));
+}
+
+function startQuiz(mode, cat){
+  let pool = DATA.slice(), title = '';
+  if(mode === 'wrong'){
+    pool = DATA.filter(d => (S.wrong[d.n]||0) > 0 && boxOf(d.n) < 3);
+    title = '错题重练';
+  } else if(mode === 'weak'){
+    pool = weakPool();
+    title = '薄弱混合 20 题';
+  } else if(mode === 'chapter'){
+    pool = DATA.filter(d => d.c === cat);
+    const c = CATS.find(x => x.id === cat);
+    title = '章节测验 · ' + (c ? c.name : '');
+  } else {
+    title = '随机 ' + mode + ' 题';
+  }
+  if(!pool.length){
+    $('#quizStage').innerHTML = '<div class="card empty"><h3>这里还没有题</h3><p>先做几轮闪卡，忘了的题会进入错题池。</p><div class="row"><button class="btn primary" onclick="startQuiz(10)">随机练 10 题</button></div></div>';
+    return;
+  }
+  shuffle(pool);
+  let n;
+  if(mode === 'chapter') n = pool.length;
+  else if(mode === 'wrong' || mode === 'weak') n = Math.min(20, pool.length);
+  else n = Math.min(mode, pool.length);
+  qz = { list: pool.slice(0, n), i:0, ok:0, revealed:false, running:true, wrongs:[], title:title, mode:mode, cat:cat || '' };
+  renderQuiz();
+}
+
+function replayQuiz(){
+  if(qz.mode === 'chapter') startQuiz('chapter', qz.cat);
+  else startQuiz(qz.mode || 10);
+}
+
+function showChapterPick(){
+  const el = $('#chapterPick');
+  if(el) el.classList.toggle('hide');
+}
+
+function renderQuiz(){
+  const el = $('#quizStage');
+
+  if(!qz.running){
+    const wrongCount = DATA.filter(d => (S.wrong[d.n]||0) > 0 && boxOf(d.n) < 3).length;
+    const weakCount = DATA.filter(d => boxOf(d.n) >= 0 && boxOf(d.n) <= 2).length;
+    el.innerHTML =
+      '<div class="card setup">' +
+        '<h3>抽一轮，闭卷自测</h3>' +
+        '<p>先在心里把答案说完整，再翻开对照。凭感觉打分，不要骗自己。</p>' +
+        '<div class="pick">' +
+          '<button onclick="startQuiz(10)"><span>随机 10 题</span><small>约 10 分钟</small></button>' +
+          '<button onclick="startQuiz(20)"><span>随机 20 题</span><small>约 20 分钟</small></button>' +
+          '<button onclick="startQuiz(&quot;weak&quot;)"><span>薄弱混合 20 题</span><small>错题 ' + wrongCount + ' · 加固中 ' + weakCount + ' · 依次取</small></button>' +
+          '<button onclick="showChapterPick()"><span>章节测验</span><small>抽整章全部题并打乱</small></button>' +
+          '<button onclick="startQuiz(&quot;wrong&quot;)"><span>错题重练</span><small>' + (wrongCount ? wrongCount + ' 道待攻克' : '暂无错题') + '</small></button>' +
+        '</div>' +
+        '<div class="chips hide" id="chapterPick" style="flex-wrap:wrap;overflow:visible;padding-top:14px">' +
+          CATS.map(c => '<button class="chip" onclick="startQuiz(&quot;chapter&quot;,&quot;' + c.id + '&quot;)">' +
+            c.name + ' ' + DATA.filter(d => d.c === c.id).length + '</button>').join('') +
+        '</div>' +
+      '</div>';
+    return;
+  }
+
+  if(qz.i >= qz.list.length){
+    const n = qz.list.length;
+    const rate = n ? Math.round(qz.ok / n * 100) : 0;
+    const byCat = {};
+    qz.wrongs.forEach(w => { byCat[w.c] = (byCat[w.c] || 0) + 1; });
+    const catLine = CATS.filter(c => byCat[c.id]).map(c => c.name + ' ' + byCat[c.id]).join(' · ') || '无';
+    el.innerHTML =
+      '<div class="card">' +
+        '<div class="score"><div class="num">' + qz.ok + '<small> / ' + n + '</small></div>' +
+        '<p>' + (rate >= 90 ? '很稳，这一章可以放心了' : rate >= 70 ? '基本拿下，把错的再滚一遍' : '还有漏洞，回到闪卡多滚几轮') + '</p></div>' +
+        '<p class="muted" style="font-size:12.5px;text-align:center;margin-top:2px">本轮错题分布：' + catLine + '</p>' +
+        (qz.wrongs.length
+          ? '<div style="margin-top:18px">' +
+              '<h3 style="font-size:14px;margin-bottom:6px">这轮没答上来的</h3>' +
+              qz.wrongs.map(w => '<div class="wrongrow"><i>' + pad(w.n) + '</i><span>' + esc(w.q) + '</span></div>').join('') +
+            '</div>'
+          : '') +
+        '<div class="row" style="justify-content:center;margin-top:22px">' +
+          '<button class="btn primary" onclick="replayQuiz()">再来一轮</button>' +
+          '<button class="btn" onclick="go(\'flash\')">回到闪卡</button>' +
+        '</div>' +
+      '</div>';
+    return;
+  }
+
+  const d = qz.list[qz.i];
+  const cat = CATS.find(c => c.id === d.c);
+  el.innerHTML =
+    '<div class="rowline"><span>' + qz.title + '</span><span>' + (qz.i+1) + ' / ' + qz.list.length + '</span></div>' +
+    '<div class="card">' +
+      '<div class="qmeta"><span class="tagcat">' + (cat?cat.name:'') + '</span><span>第 ' + d.n + ' 题</span></div>' +
+      '<div class="qtext">' + esc(d.q) + '</div>' +
+      (qz.revealed
+        ? '<div class="ans">' + renderAnswer(d, false) + '</div>'
+        : '<div class="tap">先自己作答，再翻开</div>') +
+    '</div>' +
+    (qz.revealed
+      ? '<div class="grades">' +
+          '<button class="grade g0" onclick="qzGrade(false)"><span>没答上</span><small>回到盒 0</small></button>' +
+          '<button class="grade g2" onclick="qzGrade(true)"><span>答对了</span><small>进阶一盒</small></button>' +
+        '</div>'
+      : '<div class="row" style="margin-top:14px"><button class="btn primary" style="flex:1;padding:15px" onclick="qzReveal()">翻开答案</button></div>');
+}
+
+function qzReveal(){ qz.revealed = true; renderQuiz(); }
+
+function qzGrade(ok){
+  const d = qz.list[qz.i];
+  const n = d.n, b = S.box[n], t = todayRec();
+  if(b === undefined) t.n = (t.n||0) + 1;
+  t.r = (t.r||0) + 1;
+
+  if(ok){
+    const nb = Math.min(5, (b||0) + 1);
+    S.box[n] = nb;
+    S.due[n] = clampDue(Date.now() + intervals()[nb] * 86400000);
+    if(S.wrong[n] && nb >= 3) delete S.wrong[n];
+    qz.ok++;
+    t.g = (t.g||0) + 1;
+  } else {
+    S.box[n] = 0;
+    S.due[n] = clampDue(Date.now() + 5*60*1000);
+    S.wrong[n] = (S.wrong[n]||0) + 1;
+    qz.wrongs.push(d);
+  }
+  S.seen[n] = (S.seen[n]||0) + 1;
+  save();
+  qz.i++;
+  qz.revealed = false;
+  renderQuiz();
+  renderTop();
+}
+
+/* ============ 统计与设置 ============ */
+function streak(){
+  let n = 0;
+  const d = studyDate();
+  for(let i=0;i<400;i++){
+    const k = dstr(d);
+    if((S.history[k]||{}).r > 0){ n++; }
+    else if(i > 0){ break; }
+    d.setDate(d.getDate() - 1);
+  }
+  return n;
+}
+
+function renderStats(){
+  const t = todayRec();
+  const total = DATA.length;
+  const started = startedCount();
+  const strong = DATA.filter(d => (S.box[d.n]||0) >= 3).length;
+  const mid = DATA.filter(d => S.box[d.n] !== undefined && (S.box[d.n]||0) > 0 && (S.box[d.n]||0) < 3).length;
+  const weak = DATA.filter(d => S.box[d.n] === 0).length;
+  const days = Object.keys(S.history).filter(k => (S.history[k].r||0) > 0).length;
+  const totalReviews = Object.keys(S.history).reduce((a,k) => a + (S.history[k].r||0), 0);
+  const wrongList = DATA.filter(d => S.wrong[d.n]).sort((a,b) => S.wrong[b.n] - S.wrong[a.n]).slice(0,6);
+
+  const rows = CATS.map(c => {
+    const arr = DATA.filter(d => d.c === c.id);
+    const ok = arr.filter(d => (S.box[d.n]||0) >= 3).length;
+    const p = arr.length ? Math.round(ok/arr.length*100) : 0;
+    return '<div class="cline"><span class="nm">' + c.name + '</span>' +
+           '<span class="track"><i style="width:' + p + '%"></i></span>' +
+           '<span class="val">' + ok + '/' + arr.length + '</span></div>';
+  }).join('');
+
+  /* 近 14 天复习量（按学习日） */
+  const bars = [];
+  const base = studyDate();
+  for(let i=13;i>=0;i--){
+    const d = new Date(base.getFullYear(), base.getMonth(), base.getDate() - i);
+    const k = dstr(d);
+    bars.push({ k:k, day:d.getDate(), v:(S.history[k]||{}).r || 0, today:i === 0 });
+  }
+  const maxV = Math.max(1, ...bars.map(b => b.v));
+  const sum14 = bars.reduce((a,b) => a + b.v, 0);
+  const chart =
+    '<div class="card" style="padding:16px 14px 10px">' +
+      '<div class="chart">' +
+        bars.map(b =>
+          '<div class="col' + (b.today ? ' today' : '') + '" title="' + b.k + '：' + b.v + ' 题">' +
+            '<div class="bararea"><i style="height:' + (b.v ? Math.max(6, Math.round(b.v / maxV * 100)) : 2) + '%"></i></div>' +
+            '<span>' + b.day + '</span>' +
+          '</div>').join('') +
+      '</div>' +
+    '</div>';
+
+  const examLine = (examDaysText() || '未设置考试日期') + ' · 还有 ' + (total - strong) + ' 题未掌握';
+
+  $('#statsStage').innerHTML =
+    '<div class="card" style="text-align:center;padding:26px 22px">' +
+      '<div style="font-size:46px;font-family:\'Songti SC\',serif;line-height:1.1;color:var(--accent)">' + mastery() + '<span style="font-size:18px">%</span></div>' +
+      '<p class="muted" style="font-size:12.5px;margin-top:6px">全书掌握度 · 已学 ' + started + ' / ' + total + ' 题，其中掌握 ' + strong + ' 题</p>' +
+      '<p class="muted" style="font-size:11px;margin-top:4px">同一题连续答对 3 轮（记忆盒 ≥ 3）才算掌握</p>' +
+      '<p style="font-size:13px;margin-top:10px;color:var(--accent)">' + examLine + '</p>' +
+    '</div>' +
+    '<div class="statgrid" style="margin-top:12px">' +
+      '<div class="stat"><b>' + (t.r||0) + '</b><span>今日复习</span></div>' +
+      '<div class="stat"><b>' + streak() + '</b><span>连续学习天数</span></div>' +
+      '<div class="stat"><b>' + mid + '</b><span>巩固中</span></div>' +
+      '<div class="stat"><b>' + weak + '</b><span>待加强</span></div>' +
+    '</div>' +
+
+    '<div class="sec"><h3><span>分类进度</span><span class="muted" style="font-size:11px;font-weight:400">累计复习 ' + totalReviews + ' 次 · 学习 ' + days + ' 天</span></h3>' + rows + '</div>' +
+
+    '<div class="sec"><h3><span>近 14 天复习量</span><span class="muted" style="font-size:11px;font-weight:400">合计 ' + sum14 + ' 题 · 日均 ' + Math.round(sum14 / 14) + '</span></h3>' + chart + '</div>' +
+
+    (wrongList.length
+      ? '<div class="sec"><h3><span>易错题</span><span class="muted" style="font-size:11px;font-weight:400">按遗忘次数</span></h3>' +
+        '<div class="card" style="padding:6px 18px">' +
+        wrongList.map(d => '<div class="wrongrow"><i>×' + S.wrong[d.n] + '</i><span>' + esc(d.q) + '</span></div>').join('') +
+        '</div></div>'
+      : '') +
+
+    '<div class="sec"><h3>设置</h3>' +
+      '<div class="card" style="padding:6px 18px">' +
+        '<div class="setrow"><span>考试日期</span>' +
+          '<span class="row" style="gap:8px">' +
+            '<input class="datein" type="date" id="examDate" value="' + (S.exam || '') + '">' +
+            (S.exam ? '<button class="mini" onclick="clearExam()">清除</button>' : '') +
+          '</span></div>' +
+        '<div class="setrow"><span>外观</span>' +
+          '<span class="segbtn">' +
+            '<button class="' + (S.theme==='auto'?'on':'') + '" onclick="setTheme(\'auto\')">跟随系统</button>' +
+            '<button class="' + (S.theme==='light'?'on':'') + '" onclick="setTheme(\'light\')">浅色</button>' +
+            '<button class="' + (S.theme==='dark'?'on':'') + '" onclick="setTheme(\'dark\')">深色</button>' +
+          '</span></div>' +
+        '<div class="setrow"><span>答案字号</span>' +
+          '<span class="segbtn">' +
+            '<button class="' + (S.font==1?'on':'') + '" onclick="setFont(1)">小</button>' +
+            '<button class="' + (S.font==2?'on':'') + '" onclick="setFont(2)">标准</button>' +
+            '<button class="' + (S.font==3?'on':'') + '" onclick="setFont(3)">大</button>' +
+          '</span></div>' +
+        '<div class="setrow"><span>学习记录</span><button class="mini danger" onclick="resetAll()">清空进度</button></div>' +
+      '</div>' +
+    '</div>' +
+
+    '<p class="muted" style="font-size:11.5px;text-align:center;margin:22px 0 6px;line-height:1.7">' +
+      '90 道简答取自田玉平《自动控制原理》复习资料<br>原文档公式为图片，已按标准教材补写为文字式</p>';
+}
+
+function clearExam(){
+  S.exam = '';
+  save();
+  startSession();
+  renderTop();
+  renderStats();
+}
+
+function resetAll(){
+  if(!confirm('清空全部记忆进度？题目、考试日期与重点标记不会删除。')) return;
+  const intro = S.intro;
+  S = {box:{}, due:{}, seen:{}, wrong:{}, history:{}, star:S.star || {}, exam:S.exam || '', theme:S.theme, font:S.font, intro:intro};
+  save();
+  startSession();
+  renderTop();
+  renderStats();
+  go('flash');
+}
+
+/* ============ 初始化 ============ */
+function storageOK(){
+  try{ localStorage.setItem('__probe','1'); localStorage.removeItem('__probe'); return true; }
+  catch(e){ return false; }
+}
+
+function init(){
+  applyTheme();
+  if(!storageOK()){
+    document.body.insertAdjacentHTML('afterbegin',
+      '<div class="notice">当前打开方式不允许保存学习进度。请用 Safari 打开此文件（或添加到主屏幕）后再学习。</div>');
+  }
+  document.body.dataset.fs = S.font;
+  renderTop();
+
+  $$('.tab').forEach(b => b.addEventListener('click', () => go(b.dataset.v)));
+
+  const sel = $('#reciteCat');
+  sel.innerHTML = '<option value="all">全部分类</option>' +
+    CATS.map(c => '<option value="' + c.id + '">' + c.name + '</option>').join('');
+  sel.addEventListener('change', () => { rec.cat = sel.value; rec.i = 0; renderRecite(); });
+
+  $('#btnOpenAll').addEventListener('click', e => {
+    rec.open = !rec.open;
+    e.currentTarget.textContent = rec.open ? '重新遮挡' : '全部揭开';
+    renderRecite();
+  });
+
+  $('#btnShuffle').addEventListener('click', () => { startSession(); if(!session.list.length) startExtra(); });
+
+  $('#search').addEventListener('input', e => { ls.q = e.target.value; renderList(); });
+
+  $('#catChips').addEventListener('click', e => {
+    const c = e.target.closest('.chip');
+    if(!c) return;
+    ls.cat = c.dataset.cat;
+    renderList();
+  });
+
+  $('#listWrap').addEventListener('click', e => {
+    if(e.target.closest('[data-star]')) return;
+    const head = e.target.closest('.ihead');
+    if(!head) return;
+    const art = head.parentElement;
+    const n = Number(art.dataset.n);
+    if(ls.open.has(n)) ls.open.delete(n); else ls.open.add(n);
+    art.classList.toggle('open');
+  });
+
+  const st = $('#reciteState');
+  st.innerHTML = STATES.map(s => '<option value="' + s.id + '">' + s.name + '</option>').join('');
+  st.addEventListener('change', () => { rec.state = st.value; rec.i = 0; renderRecite(); });
+
+  const pb = $('#btnPoints');
+  if(pb) pb.addEventListener('click', togglePoints);
+
+  $('#statsStage').addEventListener('change', e => {
+    if(e.target && e.target.id === 'examDate'){
+      S.exam = e.target.value;
+      save();
+      startSession();
+      renderTop();
+      renderStats();
+    }
+  });
+
+  document.addEventListener('click', e => {
+    const s = e.target.closest('[data-star]');
+    if(s) toggleStar(Number(s.dataset.star));
+  });
+
+  if(!S.intro){
+    $('#tip').classList.remove('hide');
+  } else {
+    $('#tip').classList.add('hide');
+  }
+  $('#tipClose').addEventListener('click', () => {
+    S.intro = true; save();
+    $('#tip').classList.add('hide');
+  });
+
+  window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => {
+    if(S.theme === 'auto') applyTheme();
+  });
+
+  startSession();
+}
+init();
+</script>
+</body>
+</html>
